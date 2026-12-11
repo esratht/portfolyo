@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="tr" data-skin="gece">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esra Tahtalı uygulamaları</title>
+<meta name="claude:search" content="Bağımsız bir uygulama geliştiricisinin iOS ve Android uygulamalarını tek sayfada toplayan portfolyo. Üstte bir telefon ana ekranında uygulama simgeleri, altında her uygulama için kategori, kısa açıklama, fiyat ve mağaza bağlantısı olan kartlar var. Kategoriye göre süzülebilir; gece mavisi zemin, lila vurgular ve mistik bir havası var.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;600;700&family=Cinzel:wght@500;700&family=Inter:wght@400;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday showcase, warm and personal, a developer's shop window
+   IDEA a phone home screen filled with her own apps, like a shelf of finished products
+   PICTURE a large phone mockup whose grid of hand-drawn icons links to each app card
+   COLOUR rose ground, deep bordeaux ink, plum night; each app keeps its own icon hue
+   TYPE DM Serif Display for titles + Manrope for text
+   LAYOUT laptop: intro left, phone right, then filter row and a 2-3 column card grid; phone: title, phone, cards stacked */
+:root{color-scheme:light dark;--bg:light-dark(#fbe6ec,#1a0b12);--ink:light-dark(#4a0d26,#f8dbe5);--soft:light-dark(#7a3a52,#d6a7b8);--card:light-dark(#fff6f8,#26121b);--line:light-dark(#efc3d0,#43202f);--acc:light-dark(#b0123f,#ff7aa2);--band:light-dark(#5a0f2e,#2a0f1c);--onband:#fde8ef;--lead:#f3c9d7;--hbtn:#fde8ef;--hbtnink:#4a0d26;--scr:radial-gradient(120% 70% at 50% 0%,#ffb3c8 0%,#e05a85 45%,#6d1236 100%);--case:linear-gradient(160deg,#2b0a18,#120409);--rim:#7c2a49;--dfont:"DM Serif Display",Georgia,serif;--bfont:Manrope,system-ui,sans-serif;--r:22px;--dw:400}
+:root[data-skin=gece]{color-scheme:dark;--bg:#0c0a1f;--ink:#ece6ff;--soft:#a99fd0;--card:#16132f;--line:#2c2654;--acc:#c9b6ff;--band:#07061a;--onband:#ece6ff;--lead:#b9addf;--hbtn:#c9b6ff;--hbtnink:#120d2e;--scr:radial-gradient(110% 80% at 50% 10%,#3b2f7a 0%,#1a1442 50%,#07061a 100%);--case:linear-gradient(160deg,#1c1840,#05040f);--rim:#4b3f8a;--dfont:Cinzel,Georgia,serif;--dw:500}
+:root[data-skin=sade]{color-scheme:light;--bg:#ffffff;--ink:#111111;--soft:#5f6368;--card:#f6f6f7;--line:#e4e4e7;--acc:#1f4fd8;--band:#f6f6f7;--onband:#111111;--lead:#3c4043;--hbtn:#111111;--hbtnink:#ffffff;--scr:linear-gradient(180deg,#dfe6f3,#b7c4dd);--case:linear-gradient(160deg,#2a2a2e,#111);--rim:#3a3a3f;--dfont:Inter,system-ui,sans-serif;--bfont:Inter,system-ui,sans-serif;--r:14px;--dw:700}
+:root[data-skin=renkli]{color-scheme:light;--bg:#fff4c7;--ink:#2b1a4a;--soft:#5c4a7a;--card:#ffffff;--line:#ffd96b;--acc:#ff4d8d;--band:#6a3cf0;--onband:#ffffff;--lead:#e6dcff;--hbtn:#ffd23f;--hbtnink:#2b1a4a;--scr:linear-gradient(160deg,#ff8ab3 0%,#ffb84d 50%,#5ce1c6 100%);--case:linear-gradient(160deg,#2b1a4a,#160c2b);--rim:#ff4d8d;--dfont:Fredoka,system-ui,sans-serif;--bfont:Fredoka,system-ui,sans-serif;--r:28px;--dw:700}
+:root[data-skin=sade] .stats b,:root[data-skin=sade] h1,:root[data-skin=sade] h2{letter-spacing:-.03em}
+:root[data-skin=renkli] .card{border-width:2.5px;box-shadow:6px 6px 0 var(--line)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--bfont);overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--band);color:var(--onband)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center}
+h1,h2{font-family:var(--dfont);font-weight:var(--dw);line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,5.4vw,60px)}
+h2{font-size:clamp(28px,3.4vw,38px)}
+.lead{font-size:17px;max-width:34em;margin:18px 0 26px;color:var(--lead)}
+.stats{display:flex;flex-wrap:wrap;gap:12px 32px;margin:0 0 28px;padding:0;list-style:none}
+.stats b{display:block;font-family:var(--dfont);font-size:40px;font-weight:var(--dw);line-height:1}
+.stats span{font-size:14px;color:var(--lead)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;border-radius:14px;text-decoration:none;font-weight:700;font-size:15px;border:1.5px solid currentColor}
+.btn small{display:block;font-weight:400;font-size:12px;opacity:.8;line-height:1.1}
+.btn svg{width:22px;height:22px;flex:none}
+.hero .btn{background:var(--hbtn);color:var(--hbtnink);border-color:var(--hbtn)}
+.hero .btn.ghost{background:transparent;color:var(--onband);border-color:var(--onband)}
+.btn:focus-visible,.chip:focus-visible,.ic:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.phone{justify-self:center;width:min(340px,100%);aspect-ratio:9/18.5;border-radius:46px;padding:14px;background:var(--case);box-shadow:0 0 0 2px var(--rim),0 30px 60px -20px #000a}
+.screen{height:100%;border-radius:34px;padding:52px 18px 18px;position:relative;background:var(--scr);overflow:hidden}
+.screen::before{content:"10:45";position:absolute;top:16px;left:26px;font-weight:700;font-size:14px;color:#fff}
+.screen::after{content:"";position:absolute;top:14px;left:50%;width:84px;height:24px;margin-left:-42px;border-radius:14px;background:#120409}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 12px}
+.ic{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:#fff;font-size:11px;font-weight:600;text-align:center;line-height:1.15}
+.ic i,.tile{display:grid;place-items:center;aspect-ratio:1;border-radius:22%;box-shadow:inset 0 -3px 0 #0003,0 6px 12px -6px #0006}
+.ic i{width:100%;max-width:66px}
+.ic i svg,.tile svg{width:58%;height:58%}
+.ic i,.tile{overflow:hidden}
+.ic i img,.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.ic span{text-shadow:0 1px 2px #0007;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.ic:hover i{transform:translateY(-3px)}
+@media(prefers-reduced-motion:no-preference){.ic i{transition:transform .2s}.card.hit{animation:hit 1.2s}}
+@keyframes hit{0%{box-shadow:0 0 0 0 var(--acc)}30%{box-shadow:0 0 0 6px var(--acc)}100%{box-shadow:0 0 0 0 transparent}}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}
+.head p{margin:6px 0 0;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px var(--bfont);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:12px;padding:20px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.card[hidden]{display:none}
+.top{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center}
+.tile{width:64px}
+.card h3{margin:0;font-size:19px;line-height:1.2}
+.sub{margin:2px 0 0;font-size:14px;color:var(--soft)}
+.desc{margin:0;font-size:15.5px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--soft);margin-top:auto}
+.meta b{color:var(--ink);font-weight:600}
+.card .btn{align-self:flex-start;color:var(--acc);min-height:44px;padding:8px 14px;font-size:14px}
+.card .btn:hover{background:var(--acc);color:var(--card)}
+.devs{background:var(--band);color:var(--onband)}
+.devs .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.devs p{margin:8px 0 0;color:var(--lead);max-width:36em}
+.devs .btn{background:var(--hbtn);color:var(--hbtnink);border-color:var(--hbtn)}
+.note{font-size:13px;color:var(--soft);margin:18px 0 0}
+@media(max-width:760px){.hero .wrap,.devs .wrap{grid-template-columns:minmax(0,1fr)}.phone{width:min(300px,100%)}}
+@media(max-width:600px){.screen{padding:48px 12px 14px}.grid{gap:16px 8px}.stats b{font-size:34px}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Esra Tahtalı'nın uygulamaları</h1>
+      <p class="lead">Astrolojiden zikre, interaktif aşk dizilerinden arkadaş widget'larına kadar kendi tasarlayıp yayınladığım iPhone ve Android uygulamaları. Hepsi tek yerde, mağaza bağlantılarıyla.</p>
+      <ul class="stats">
+        <li><b>10</b><span>yayında uygulama</span></li>
+        <li><b>9</b><span>App Store'da</span></li>
+        <li><b>1</b><span>Google Play'de</span></li>
+      </ul>
+      <div class="btns">
+        <a class="btn" href="https://apps.apple.com/tr/developer/esra-tahtali/id6829429715"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="18.5" r="1.2"/></svg><span><small>Tüm iOS uygulamaları</small>App Store sayfam</span></a>
+        <a class="btn ghost" href="https://play.google.com/store/apps/dev?id=4773794811131025127"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9z"/></svg><span><small>Android uygulamaları</small>Google Play sayfam</span></a>
+      </div>
+    </div>
+    <div class="phone" aria-label="Uygulama simgeleri">
+      <div class="screen"><nav class="grid" id="home"></nav></div>
+    </div>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Uygulamalar</h2>
+        <p>Bir simgeye dokunursan ilgili karta gidersin.</p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Kategoriye göre süz"></div>
+    </div>
+    <div class="cards" id="cards"></div>
+    <p class="note">Bilgiler 11 Aralık 2026'da App Store ve Google Play sayfalarından alındı. Fiyatlar Türkiye mağazasına göredir ve değişebilir.</p>
+  </div>
+</main>
+
+<section class="band devs">
+  <div class="wrap">
+    <div>
+      <h2>Yeni uygulamalar yolda</h2>
+      <p>Yayınladığım her yeni uygulama geliştirici sayfalarımda ilk orada görünür. Takipte kalmak için iki mağaza sayfamı kaydedebilirsin.</p>
+    </div>
+    <div class="btns">
+      <a class="btn" href="https://apps.apple.com/tr/developer/esra-tahtali/id6829429715">App Store</a>
+      <a class="btn" href="https://play.google.com/store/apps/dev?id=4773794811131025127">Google Play</a>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+const G={
+ wheel:'<circle cx="12" cy="12" r="9" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4" stroke="#fff" stroke-width="1" opacity=".7"/>',
+ comet:'<circle cx="16" cy="8" r="4" fill="#fff"/><path d="M13 11L3 21M12 8.5L4 14M15.5 12L10 20" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".85"/>',
+ drama:'<path d="M4 5h16v10H10l-5 4v-4H4z" fill="#fff"/><path d="M12 13s-3.5-2-3.5-4a1.8 1.8 0 013.5-.6 1.8 1.8 0 013.5.6c0 2-3.5 4-3.5 4z" fill="#c2185b"/>',
+ heart:'<path d="M12 20s-8-4.8-8-10.2A4.3 4.3 0 0112 7.3a4.3 4.3 0 018 2.5C20 15.2 12 20 12 20z" fill="#fff"/>',
+ ball:'<circle cx="12" cy="12" r="9" fill="#fff"/><path d="M12 8l3 2.2-1.1 3.5h-3.8L9 10.2z" fill="#1b5e20"/><path d="M12 3v5M15 10.2l4.5-1.6M13.9 13.7l2.6 4M10.1 13.7l-2.6 4M9 10.2L4.5 8.6" stroke="#1b5e20" stroke-width="1.3"/>',
+ stone:'<path d="M12 3l8 4.6v8.8L12 21l-8-4.6V7.6z" fill="#fff"/><path d="M12 3v18M4 7.6l16 8.8M20 7.6L4 16.4" stroke="#00695c" stroke-width="1" opacity=".5"/>',
+ beads:'<g fill="#fff"><circle cx="12" cy="4" r="1.8"/><circle cx="17.7" cy="6.3" r="1.8"/><circle cx="20" cy="12" r="1.8"/><circle cx="17.7" cy="17.7" r="1.8"/><circle cx="12" cy="20" r="1.8"/><circle cx="6.3" cy="17.7" r="1.8"/><circle cx="4" cy="12" r="1.8"/><circle cx="6.3" cy="6.3" r="1.8"/></g>',
+ receipt:'<path d="M6 3h12v18l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5L6 21z" fill="#fff"/><path d="M9 8h6M9 11h6M9 14h4" stroke="#e65100" stroke-width="1.6" stroke-linecap="round"/>',
+ machine:'<rect x="4" y="9" width="16" height="9" rx="2" fill="#fff"/><path d="M7 9V4h10v5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8 18v3h8v-3" fill="#fff"/><circle cx="16.5" cy="12.5" r="1.3" fill="#4527a0"/>',
+ shield:'<path d="M12 3l8 3v6c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V6z" fill="#fff"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>'
+};
+const A=[
+ {id:'esrarli',n:'Esrarlı Astroloji',s:'Doğum haritası, rektifikasyon, sinastri',c:'Yaşam Tarzı',g:'astro',p:'android',ic:'wheel',bg:'linear-gradient(150deg,#7b1fa2,#311b92)',d:'Doğum haritanı farklı astroloji ekollerine göre Türkçe yorumlar. Doğum saati bulma (rektifikasyon), ilişki uyumu (sinastri) ve günlük gökyüzü bölümleri var.',m:['Ücretsiz, uygulama içi satın alma','Play puanı 5,0','100+ indirme'],u:'https://play.google.com/store/apps/details?id=com.massalverse.app&hl=tr'},
+ {id:'astrolog',n:'Kuyruklu Yıldız: Astrolog Ol',s:'Astroloji okulu ve ofis oyunu',c:'Simülasyon',g:'oyun',p:'ios',ic:'comet',bg:'linear-gradient(150deg,#283593,#0d1440)',d:'Bir çatı katında eski bir defterle başlayan simülasyon oyunu. Harita okuma derslerini alıp danışanların haritalarını çözüyor, itibar kazanıp kendi ofisini ve akademini kuruyorsun.',m:['Ücretsiz deneme','Tam oyun tek seferlik ₺499,99','Reklam yok'],u:'https://apps.apple.com/us/app/kuyruklu-y%C4%B1ld%C4%B1z-astrolog-ol/id6844914787'},
+ {id:'tatli',n:'Tatlı Sert',s:'Seçimli kısa aşk dizileri',c:'Rol Yapma',g:'oyun',p:'ios',ic:'drama',bg:'linear-gradient(150deg,#ec407a,#880e4f)',d:'Yaklaşık üç dakikalık bölümlerden oluşan interaktif aşk dizileri. Seçimlerin hikâyeyi değiştiriyor; sahnelerin çoğu mesajlaşma ve aile grubu sohbetleri üzerinden akıyor.',m:['Ücretsiz, dizi paketleri satın alınabilir'],u:'https://apps.apple.com/us/app/tatl%C4%B1-sert/id6845123558'},
+ {id:'kiz',n:'Kız Muhabbeti',s:'Kızlarınla kalp widget’ı',c:'Sosyal Ağ',g:'sosyal',p:'ios',ic:'heart',bg:'linear-gradient(150deg,#ff80ab,#d81b60)',d:'Ruh halini arkadaşlarının ana ekranına widget olarak gönderiyorsun; onlar da hızlıca sarılma ya da cevap yolluyor. Buluşma planlama ve isteğe bağlı astroloji yorumları da var.',m:['Ücretsiz, Pro aboneliği var'],u:'https://apps.apple.com/us/app/k%C4%B1z-muhabbeti/id6841584557'},
+ {id:'tribun',n:'Tribün Kankam',s:'Kankanla maç günü widget’ı',c:'Sosyal Ağ',g:'sosyal',p:'ios',ic:'ball',bg:'linear-gradient(150deg,#43a047,#1b5e20)',d:'Taraftarlar maç günü durumunu tek dokunuşla arkadaşlarının ana ekranında paylaşıyor. Takım renginde temalar ve birlikte sürdürülen bir seri sayacı var.',m:['Ücretsiz, Tribün Pro aboneliği var'],u:'https://apps.apple.com/us/app/trib%C3%BCn-kankam/id6840928529'},
+ {id:'tespih',n:'Sesli Tespih',s:'Söyle, tespih aksın',c:'Yaşam Tarzı',g:'manevi',p:'ios',ic:'beads',bg:'linear-gradient(150deg,#8d6e63,#3e2723)',d:'Sesli zikir ettikçe tane ilerleyip sayı artan dijital tespih. Esmaül Hüsna ve kendi hedeflerin için sayar, ekran kilitliyken de çalışır ve verileri yalnızca telefonda tutar.',m:['Ücretsiz','Pro tek seferlik ₺99,99'],u:'https://apps.apple.com/us/app/sesli-tespih/id6839939655'},
+ {id:'esma',n:'Esma Taşı',s:'99 İsmi anlamıyla ezberle',c:'Yaşam Tarzı',g:'manevi',p:'ios',ic:'stone',bg:'linear-gradient(150deg,#26a69a,#004d40)',d:'Esmaül Hüsna\'yı anlamlarıyla ezberleten bir taş oyunu. 5x5 tahtada gösterilen anlama uyan taşı buluyorsun; kaçırdığın isimler tekrar turunda geri geliyor.',m:['İlk 22 isim ücretsiz','Tam sürüm ₺299,99'],u:'https://apps.apple.com/us/app/esma-ta%C5%9F%C4%B1/id6840545124'},
+ {id:'kismet',n:'Kısmet Fişi',s:'Ayını kapat, kuponunu al',c:'Eğlence',g:'oyun',p:'ios',ic:'receipt',bg:'linear-gradient(150deg,#ffa726,#e65100)',d:'Yedi kısa soruyu cevaplıyorsun, yılın fiş gibi basılıyor ve yeni yıl için bir kupon çıkıyor. Hedef koyup ulaştığında Instagram hikâyende paylaşabileceğin bir başarı fişi alıyorsun.',m:['Tamamen ücretsiz','Reklam ve hesap yok'],u:'https://apps.apple.com/us/app/k%C4%B1smet-fi%C5%9Fi-hedef-ve-y%C4%B1l-fi%C5%9Fi/id6835936019'},
+ {id:'nrm',n:'NRM – No Regret Machine',s:'Pişmansızlık Makinesi',c:'Eğlence',g:'oyun',p:'ios',ic:'machine',bg:'linear-gradient(150deg,#7e57c2,#311b92)',d:'Bir kararını beş soruyla makineden geçiriyorsun, cevapların pişmanlık riskiyle birlikte fiş olarak çıkıyor. Haftalar sonra nasıl hissettiğini soruyor ve zamanla örüntülerini gösteriyor.',m:['Tek seferlik ₺99,99','Çevrimdışı, abonelik yok'],u:'https://apps.apple.com/tr/app/nrm-no-regret-machine/id6835764949?l=tr'},
+ {id:'isine',n:'İşine Bak: Sınır & Odak',s:'Sınırlar ve odak, çevrimdışı',c:'Yaşam Tarzı',g:'yasam',p:'ios',ic:'shield',bg:'linear-gradient(150deg,#78909c,#263238)',d:'Evlilik, para, kilo gibi özel sorulara hazır ve esprili cevaplar veriyor. Seçtiğin uygulamaları engelleyen bir odak sayacı, sınır koyma dersleri ve haftalık rapor da içinde.',m:['Ücretsiz','Pro tek seferlik ₺99,99'],u:'https://apps.apple.com/us/app/i-%C5%9Fine-bak-s%C4%B1n%C4%B1r-odak/id6837917414'}
+];
+const F=[['all','Tümü'],['astro','Astroloji'],['oyun','Oyun ve eğlence'],['manevi','Manevi'],['sosyal','Sosyal'],['yasam','Yaşam']];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const icon=a=>`<img src="icons/${a.id}.webp" alt="" width="128" height="128">`;
+const short=n=>n.split(/[:–]/)[0].trim();
+document.getElementById('home').innerHTML=A.map(a=>`<a class="ic" href="#${a.id}" data-id="${a.id}"><i style="background:${a.bg}">${icon(a)}</i><span>${esc(short(a.n))}</span></a>`).join('');
+const plat=a=>a.p==='ios'?['App Store\'da aç','iPhone']:['Google Play\'de aç','Android'];
+document.getElementById('cards').innerHTML=A.map(a=>{const [b,pl]=plat(a);return `<article class="card" id="${a.id}" data-g="${a.g}${a.ic==='comet'?' astro':''}">
+<div class="top"><div class="tile" style="background:${a.bg}">${icon(a)}</div><div><h3>${esc(a.n)}</h3><p class="sub">${esc(a.s)}</p></div></div>
+<p class="desc">${esc(a.d)}</p>
+<div class="meta"><span><b>${pl}</b></span><span>${esc(a.c)}</span>${a.m.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+<a class="btn" href="${esc(a.u)}">${b}</a></article>`}).join('');
+const chips=document.getElementById('chips');
+chips.innerHTML=F.map(([k,l],i)=>`<button class="chip" type="button" id="f-${k}" data-k="${k}" aria-pressed="${i===0}">${l}</button>`).join('');
+const cards=[...document.querySelectorAll('.card')];
+const filt=k=>{for(const b of chips.children)b.setAttribute('aria-pressed',b.dataset.k===k);for(const c of cards)c.hidden=!(k==='all'||c.dataset.g.split(' ').includes(k))};
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)filt(b.dataset.k)});
+document.getElementById('home').addEventListener('click',e=>{const l=e.target.closest('.ic');if(!l)return;e.preventDefault();filt('all');const c=document.getElementById(l.dataset.id);c.scrollIntoView({block:'center'});c.classList.remove('hit');void c.offsetWidth;c.classList.add('hit')});
+}
+</script>
+</body>
+</html>
