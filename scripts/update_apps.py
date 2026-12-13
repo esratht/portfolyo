@@ -56,6 +56,23 @@ def clip(text, n):
     return cut[:cut.rfind(" ")].rstrip(",;:") + "…"
 
 
+BULLET = re.compile(r"^\s*(?:[•\-\*–—▸►▪✦✓✔→◆●·]|\d{1,2}[.)])\s*")
+
+
+def steps(desc):
+    """Mağaza açıklamasından 3-4 kısa "Nasıl kullanılır?" maddesi çıkarır."""
+    lines = [l.strip() for l in desc.splitlines() if l.strip()]
+    items = [clip(BULLET.sub("", l), 140) for l in lines if BULLET.match(l)]
+    if len(items) < 3:
+        paras = [p for p in re.split(r"\n\s*\n", desc) if p.strip()][1:]
+        for p in paras:
+            sent = re.split(r"(?<=[.!?])\s+", re.sub(r"\s+", " ", p).strip())[0]
+            if len(sent) > 15:
+                items.append(clip(sent, 140))
+    items = [i for i in items if len(i) > 15 and not i.endswith(":")]
+    return items[:4] if len(items) >= 2 else []
+
+
 def main():
     html = open(PAGE, encoding="utf-8").read()
     a, b = html.index(START) + len(START), html.index(END)
@@ -106,7 +123,7 @@ def main():
             "bg": BGS[len(apps) % len(BGS)], "d": clip(first, 220),
             "m": [price] if price else [],
             "u": x.get("trackViewUrl", "").split("?")[0], "tid": tid,
-            "top": top, "img": img,
+            "top": top, "img": img, "h": steps(desc),
         })
         added.append(name)
 
