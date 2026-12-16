@@ -133,6 +133,10 @@ def main():
         return
     body = "[\n" + ",\n".join(json.dumps(x, ensure_ascii=False) for x in apps) + "\n]"
     html = html[:a] + body + html[b:]
+    counts = {"all": len(apps), "ios": sum(x["p"] == "ios" for x in apps),
+              "and": sum(x["p"] == "android" for x in apps)}
+    for k, v in counts.items():  # JS çalışmadan görünen sayılar
+        html = re.sub(r'(id="n-%s">)\d+(<)' % k, r"\g<1>%d\g<2>" % v, html)
     open(PAGE, "w", encoding="utf-8").write(html)
     print("Eklendi: " + ", ".join(added))
 
