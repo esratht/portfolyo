@@ -89,6 +89,7 @@ def main():
             print(f"{country} listesi okunamadı: {e}", file=sys.stderr)
     if not found:
         sys.exit("Apple listesi okunamadı, hiçbir şey değişmedi.")
+    print(f"Apple listesinde {len(found)} uygulama var.")
 
     added = []
     for tid, x in sorted(found.items(), key=lambda kv: kv[1].get("releaseDate", "")):
