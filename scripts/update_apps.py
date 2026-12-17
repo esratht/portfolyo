@@ -20,7 +20,7 @@ GAME_SUB = {"7015": "Simülasyon", "7014": "Rol Yapma", "7017": "Strateji", "701
             "7019": "Kelime", "7003": "Arcade", "7009": "Aile", "7001": "Aksiyon", "7002": "Macera"}
 BGS = ["linear-gradient(150deg,#5c6bc0,#1a237e)", "linear-gradient(150deg,#ab47bc,#4a148c)",
        "linear-gradient(150deg,#26a69a,#004d40)", "linear-gradient(150deg,#ef5350,#7f0000)"]
-ASTRO = re.compile(r"astroloj|astrolog|burç|burc|horoscope|zodiac|doğum haritası", re.I)
+ASTRO = re.compile(r"astroloj|astrolog|burç|burc|horoscope|zodiac|doğum haritası|müneccim|muneccim|zayiçe|zayiche|yıldızname|astrologer", re.I)
 
 
 def get(url):

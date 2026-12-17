@@ -2,7 +2,7 @@ name: Yeni uygulamaları ekle
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # günde 4 kez (Türkiye saatiyle 03, 09, 15, 21)
+    - cron: "15 * * * *"   # her saat başı (yeni uygulama yoksa hiçbir şey değişmez)
   workflow_dispatch:
 
 permissions:
