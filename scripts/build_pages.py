@@ -256,7 +256,7 @@ def app_page(a, apps, idx):
     <div>
       {feats}
       <section><h2>Kısaca</h2>
-      <dl class="facts"><dt>Telefon</dt><dd>{platform(a)}</dd><dt>Tür</dt><dd>{e(a['c'])}</dd><dt>Ücret</dt><dd>{"<br>".join(e(x) for x in a["m"])}</dd><dt>Geliştirici</dt><dd><a href="{root}">Esra Tahtalı</a></dd></dl>
+      <dl class="facts"><dt>Telefon</dt><dd>{platform(a)}</dd><dt>Tür</dt><dd>{e(a['c'])}</dd><dt>Mağazada</dt><dd>{"<br>".join(e(x) for x in a["m"])}</dd><dt>Geliştirici</dt><dd><a href="{root}">Esra Tahtalı</a></dd></dl>
       <p class="note">Bilgiler mağaza sayfasından alındı. Fiyatlar Türkiye mağazasına göredir ve değişebilir.</p></section>
     </div>
   </div>
