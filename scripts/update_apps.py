@@ -40,8 +40,11 @@ def lookup(country):
 
 
 def slug(name, taken):
-    t = name.lower().translate(str.maketrans("çğıöşüâî", "cgiosuai"))
-    t = re.sub(r"[^a-z0-9]+", "-", t.split(":")[0]).strip("-")[:20].strip("-") or "app"
+    t = name.split(":")[0].replace("İ", "i").replace("I", "ı").lower()
+    t = re.sub(r"[^a-z0-9]+", "-", t.translate(str.maketrans("çğıöşüâî", "cgiosuai"))).strip("-")
+    if len(t) > 40:
+        t = t[:40].rsplit("-", 1)[0]
+    t = t or "uygulama"
     s, i = t, 2
     while s in taken:
         s, i = f"{t}-{i}", i + 1
