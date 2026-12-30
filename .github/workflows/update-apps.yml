@@ -27,13 +27,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet && [ -z "$(git status --porcelain icons)" ]; then
+          if [ -z "$(git status --porcelain)" ]; then
             echo "Sayfada değişiklik yok."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html icons
-          git commit -m "Yeni App Store uygulamaları eklendi"
+          git add -A
+          git commit -m "Uygulama listesi ve sayfalar güncellendi"
           git push
           gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages yeniden yayını tetiklenemedi; bir sonraki yayında güncellenir."

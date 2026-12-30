@@ -3,104 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Esra Tahtalı uygulamaları</title>
-<meta name="claude:search" content="Bağımsız bir uygulama geliştiricisinin iOS ve Android uygulamalarını tek sayfada toplayan portfolyo. Üstte bir telefon ana ekranında uygulama simgeleri, altında her uygulama için kategori, kısa açıklama, fiyat ve mağaza bağlantısı olan kartlar var. Kategoriye göre süzülebilir; gece mavisi zemin, lila vurgular ve mistik bir havası var.">
+<title>Esra Tahtalı | Esrarlı Astroloji ve diğer uygulamalar</title>
+<meta name="description" content="Esra Tahtalı&#x27;nın iPhone ve Android uygulamaları: Esrarlı Astroloji, Esrarlı Akademi, Müneccim Ol, Sesli Tespih, Esma Taşı ve diğerleri, mağaza bağlantılarıyla.">
+<link rel="canonical" href="https://esratht.github.io/portfolyo/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Esra Tahtalı">
+<meta property="og:title" content="Esra Tahtalı | Esrarlı Astroloji ve diğer uygulamalar">
+<meta property="og:description" content="Esra Tahtalı&#x27;nın iPhone ve Android uygulamaları: Esrarlı Astroloji, Esrarlı Akademi, Müneccim Ol, Sesli Tespih, Esma Taşı ve diğerleri, mağaza bağlantılarıyla.">
+<meta property="og:url" content="https://esratht.github.io/portfolyo/">
+<meta property="og:image" content="https://esratht.github.io/portfolyo/og/esra-tahtali.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icons/esrarli.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;600;700&family=Cinzel:wght@500;700&family=Inter:wght@400;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-/* VOICE everyday showcase, warm and personal, a developer's shop window
-   IDEA a phone home screen filled with her own apps, like a shelf of finished products
-   PICTURE a large phone mockup whose grid of hand-drawn icons links to each app card
-   COLOUR rose ground, deep bordeaux ink, plum night; each app keeps its own icon hue
-   TYPE DM Serif Display for titles + Manrope for text
-   LAYOUT laptop: intro left, phone right, then filter row and a 2-3 column card grid; phone: title, phone, cards stacked */
-:root{color-scheme:light dark;--bg:light-dark(#fbe6ec,#1a0b12);--ink:light-dark(#4a0d26,#f8dbe5);--soft:light-dark(#7a3a52,#d6a7b8);--card:light-dark(#fff6f8,#26121b);--line:light-dark(#efc3d0,#43202f);--acc:light-dark(#b0123f,#ff7aa2);--band:light-dark(#5a0f2e,#2a0f1c);--onband:#fde8ef;--lead:#f3c9d7;--hbtn:#fde8ef;--hbtnink:#4a0d26;--scr:radial-gradient(120% 70% at 50% 0%,#ffb3c8 0%,#e05a85 45%,#6d1236 100%);--case:linear-gradient(160deg,#2b0a18,#120409);--rim:#7c2a49;--dfont:"DM Serif Display",Georgia,serif;--bfont:Manrope,system-ui,sans-serif;--r:22px;--dw:400}
-:root[data-skin=gece]{color-scheme:dark;--bg:#0c0a1f;--ink:#ece6ff;--soft:#a99fd0;--card:#16132f;--line:#2c2654;--acc:#c9b6ff;--band:#07061a;--onband:#ece6ff;--lead:#b9addf;--hbtn:#c9b6ff;--hbtnink:#120d2e;--scr:radial-gradient(110% 80% at 50% 10%,#3b2f7a 0%,#1a1442 50%,#07061a 100%);--case:linear-gradient(160deg,#1c1840,#05040f);--rim:#4b3f8a;--dfont:Cinzel,Georgia,serif;--dw:500}
-:root[data-skin=sade]{color-scheme:light;--bg:#ffffff;--ink:#111111;--soft:#5f6368;--card:#f6f6f7;--line:#e4e4e7;--acc:#1f4fd8;--band:#f6f6f7;--onband:#111111;--lead:#3c4043;--hbtn:#111111;--hbtnink:#ffffff;--scr:linear-gradient(180deg,#dfe6f3,#b7c4dd);--case:linear-gradient(160deg,#2a2a2e,#111);--rim:#3a3a3f;--dfont:Inter,system-ui,sans-serif;--bfont:Inter,system-ui,sans-serif;--r:14px;--dw:700}
-:root[data-skin=renkli]{color-scheme:light;--bg:#fff4c7;--ink:#2b1a4a;--soft:#5c4a7a;--card:#ffffff;--line:#ffd96b;--acc:#ff4d8d;--band:#6a3cf0;--onband:#ffffff;--lead:#e6dcff;--hbtn:#ffd23f;--hbtnink:#2b1a4a;--scr:linear-gradient(160deg,#ff8ab3 0%,#ffb84d 50%,#5ce1c6 100%);--case:linear-gradient(160deg,#2b1a4a,#160c2b);--rim:#ff4d8d;--dfont:Fredoka,system-ui,sans-serif;--bfont:Fredoka,system-ui,sans-serif;--r:28px;--dw:700}
-:root[data-skin=sade] .stats b,:root[data-skin=sade] h1,:root[data-skin=sade] h2{letter-spacing:-.03em}
-:root[data-skin=renkli] .card{border-width:2.5px;box-shadow:6px 6px 0 var(--line)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:20px;scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--bfont);overflow-x:clip}
-a{color:inherit}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-.hero{background:var(--band);color:var(--onband)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center}
-h1,h2{font-family:var(--dfont);font-weight:var(--dw);line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
-h1{font-size:clamp(38px,5.4vw,60px)}
-h2{font-size:clamp(28px,3.4vw,38px)}
-.lead{font-size:17px;max-width:34em;margin:18px 0 26px;color:var(--lead)}
-.stats{display:flex;flex-wrap:wrap;gap:12px 32px;margin:0 0 28px;padding:0;list-style:none}
-.stats b{display:block;font-family:var(--dfont);font-size:40px;font-weight:var(--dw);line-height:1}
-.stats span{font-size:14px;color:var(--lead)}
-.btns{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;border-radius:14px;text-decoration:none;font-weight:700;font-size:15px;border:1.5px solid currentColor}
-.btn small{display:block;font-weight:400;font-size:12px;opacity:.8;line-height:1.1}
-.btn svg{width:22px;height:22px;flex:none}
-.hero .btn{background:var(--hbtn);color:var(--hbtnink);border-color:var(--hbtn)}
-.hero .btn.ghost{background:transparent;color:var(--onband);border-color:var(--onband)}
-.btn:focus-visible,.chip:focus-visible,.ic:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.phone{justify-self:center;width:min(340px,100%);aspect-ratio:9/18.5;border-radius:46px;padding:14px;background:var(--case);box-shadow:0 0 0 2px var(--rim),0 30px 60px -20px #000a}
-.screen{height:100%;border-radius:34px;padding:52px 18px 18px;position:relative;background:var(--scr);overflow:hidden}
-.screen::before{content:"10:45";position:absolute;top:16px;left:26px;font-weight:700;font-size:14px;color:#fff}
-.screen::after{content:"";position:absolute;top:14px;left:50%;width:84px;height:24px;margin-left:-42px;border-radius:14px;background:#120409}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 12px}
-.ic{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:#fff;font-size:11px;font-weight:600;text-align:center;line-height:1.15}
-.ic i,.tile{display:grid;place-items:center;aspect-ratio:1;border-radius:22%;box-shadow:inset 0 -3px 0 #0003,0 6px 12px -6px #0006}
-.ic i{width:100%;max-width:66px}
-.ic i svg,.tile svg{width:58%;height:58%}
-.ic i,.tile{overflow:hidden}
-.ic i img,.tile img{width:100%;height:100%;object-fit:cover;display:block}
-.ic span{text-shadow:0 1px 2px #0007;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
-.ic:hover i{transform:translateY(-3px)}
-@media(prefers-reduced-motion:no-preference){.ic i{transition:transform .2s}.card.hit{animation:hit 1.2s}}
-@keyframes hit{0%{box-shadow:0 0 0 0 var(--acc)}30%{box-shadow:0 0 0 6px var(--acc)}100%{box-shadow:0 0 0 0 transparent}}
-.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}
-.head p{margin:6px 0 0;color:var(--soft)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px var(--bfont);cursor:pointer}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
-.card{display:flex;flex-direction:column;gap:12px;padding:20px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
-.card[hidden]{display:none}
-.top{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center}
-.tile{width:64px}
-.card h3{margin:0;font-size:19px;line-height:1.2}
-.sub{margin:2px 0 0;font-size:14px;color:var(--soft)}
-.desc{margin:0;font-size:15.5px}
-.how{border-top:1px solid var(--line);margin:0}
-.how summary{min-height:44px;display:flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font:600 15px var(--bfont);color:var(--acc);border-radius:8px}
-.how summary::-webkit-details-marker{display:none}
-.how summary::after{content:"+";margin-left:auto;font-size:22px;line-height:1}
-.how[open] summary::after{content:"\2212"}
-.how summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.how ol{margin:2px 0 8px;padding-left:22px;display:grid;gap:8px;font-size:15px;line-height:1.45}
-.how li::marker{color:var(--acc);font-weight:700}
-.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--soft);margin-top:auto}
-.meta b{color:var(--ink);font-weight:600}
-.card .btn{align-self:flex-start;color:var(--acc);min-height:44px;padding:8px 14px;font-size:14px}
-.card .btn:hover{background:var(--acc);color:var(--card)}
-.devs{background:var(--band);color:var(--onband)}
-.devs .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
-.devs p{margin:8px 0 0;color:var(--lead);max-width:36em}
-.devs .btn{background:var(--hbtn);color:var(--hbtnink);border-color:var(--hbtn)}
-.note{font-size:13px;color:var(--soft);margin:18px 0 0}
-@media(max-width:760px){.hero .wrap,.devs .wrap{grid-template-columns:minmax(0,1fr)}.phone{width:min(300px,100%)}}
-@media(max-width:600px){.screen{padding:48px 12px 14px}.grid{gap:16px 8px}.stats b{font-size:34px}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Manrope:wght@400;600;700&amp;family=Cinzel:wght@500;700&amp;family=Inter:wght@400;600;700&amp;family=Fredoka:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://esratht.github.io/portfolyo/#site", "url": "https://esratht.github.io/portfolyo/", "name": "Esra Tahtalı", "inLanguage": "tr", "publisher": {"@id": "https://esratht.github.io/portfolyo/#esra"}}, {"@type": "Person", "@id": "https://esratht.github.io/portfolyo/#esra", "name": "Esra Tahtalı", "url": "https://esratht.github.io/portfolyo/", "sameAs": ["https://apps.apple.com/tr/developer/esra-tahtali/id6829429715", "https://play.google.com/store/apps/dev?id=4773794811131025127"]}, {"@type": "ItemList", "name": "Esra Tahtalı'nın uygulamaları", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Esrarlı Astroloji", "url": "https://esratht.github.io/portfolyo/esrarli-astroloji/"}, {"@type": "ListItem", "position": 2, "name": "Esrarlı Akademi: Astroloji", "url": "https://esratht.github.io/portfolyo/esrarli-akademi/"}, {"@type": "ListItem", "position": 3, "name": "Müneccim Ol", "url": "https://esratht.github.io/portfolyo/muneccim-ol/"}, {"@type": "ListItem", "position": 4, "name": "Tatlı Sert", "url": "https://esratht.github.io/portfolyo/tatli-sert/"}, {"@type": "ListItem", "position": 5, "name": "Kız Muhabbeti", "url": "https://esratht.github.io/portfolyo/kiz-muhabbeti/"}, {"@type": "ListItem", "position": 6, "name": "Tribün Kankam", "url": "https://esratht.github.io/portfolyo/tribun-kankam/"}, {"@type": "ListItem", "position": 7, "name": "Sesli Tespih", "url": "https://esratht.github.io/portfolyo/sesli-tespih/"}, {"@type": "ListItem", "position": 8, "name": "Esma Taşı", "url": "https://esratht.github.io/portfolyo/esma-tasi/"}, {"@type": "ListItem", "position": 9, "name": "Kısmet Fişi", "url": "https://esratht.github.io/portfolyo/kismet-fisi/"}, {"@type": "ListItem", "position": 10, "name": "NRM – No Regret Machine", "url": "https://esratht.github.io/portfolyo/nrm-no-regret-machine/"}, {"@type": "ListItem", "position": 11, "name": "İşine Bak: Sınır & Odak", "url": "https://esratht.github.io/portfolyo/isine-bak/"}, {"@type": "ListItem", "position": 12, "name": "Developer Ol", "url": "https://esratht.github.io/portfolyo/developer-ol/"}, {"@type": "ListItem", "position": 13, "name": "Siper Hattı", "url": "https://esratht.github.io/portfolyo/siper-hatti/"}, {"@type": "ListItem", "position": 14, "name": "Uzay Macerası", "url": "https://esratht.github.io/portfolyo/uzay-macerasi/"}]}]}</script>
 </head>
 <body>
 <header class="band hero">
   <div class="wrap">
     <div>
       <h1>Esra Tahtalı'nın uygulamaları</h1>
-      <p class="lead">Astrolojiden zikre, interaktif aşk dizilerinden arkadaş widget'larına kadar kendi tasarlayıp yayınladığım iPhone ve Android uygulamaları. Hepsi tek yerde, mağaza bağlantılarıyla.</p>
+      <p class="lead">Ben Esra Tahtalı, <a href="esrarli-astroloji/">Esrarlı Astroloji</a>'nin geliştiricisiyim. Astrolojiden zikre, interaktif aşk dizilerinden arkadaş widget'larına kadar kendi tasarlayıp yayınladığım iPhone ve Android uygulamaları burada, mağaza bağlantılarıyla.</p>
       <ul class="stats">
         <li><b id="n-all">14</b><span>yayında uygulama</span></li>
         <li><b id="n-ios">13</b><span>App Store'da</span></li>
@@ -112,7 +40,7 @@ h2{font-size:clamp(28px,3.4vw,38px)}
       </div>
     </div>
     <div class="phone" aria-label="Uygulama simgeleri">
-      <div class="screen"><nav class="grid" id="home"></nav></div>
+      <div class="screen"><nav class="grid" id="home"><a class="ic" href="#esrarli" data-id="esrarli"><i style="background:linear-gradient(150deg,#7b1fa2,#311b92)"><img src="icons/esrarli.webp" alt="" width="128" height="128"></i><span>Esrarlı Astroloji</span></a><a class="ic" href="#astrolog" data-id="astrolog"><i style="background:linear-gradient(150deg,#0f5c55,#06141f)"><img src="icons/esrarli.webp" alt="" width="128" height="128"></i><span>Esrarlı Akademi</span></a><a class="ic" href="#muneccim-ol" data-id="muneccim-ol"><i style="background:linear-gradient(150deg,#8e24aa,#1a0b3d)"><img src="icons/muneccim-ol.png" alt="" width="128" height="128"></i><span>Müneccim Ol</span></a><a class="ic" href="#tatli" data-id="tatli"><i style="background:linear-gradient(150deg,#ec407a,#880e4f)"><img src="icons/tatli.webp" alt="" width="128" height="128"></i><span>Tatlı Sert</span></a><a class="ic" href="#kiz" data-id="kiz"><i style="background:linear-gradient(150deg,#ff80ab,#d81b60)"><img src="icons/kiz.webp" alt="" width="128" height="128"></i><span>Kız Muhabbeti</span></a><a class="ic" href="#tribun" data-id="tribun"><i style="background:linear-gradient(150deg,#43a047,#1b5e20)"><img src="icons/tribun.webp" alt="" width="128" height="128"></i><span>Tribün Kankam</span></a><a class="ic" href="#tespih" data-id="tespih"><i style="background:linear-gradient(150deg,#8d6e63,#3e2723)"><img src="icons/tespih.webp" alt="" width="128" height="128"></i><span>Sesli Tespih</span></a><a class="ic" href="#esma" data-id="esma"><i style="background:linear-gradient(150deg,#26a69a,#004d40)"><img src="icons/esma.webp" alt="" width="128" height="128"></i><span>Esma Taşı</span></a><a class="ic" href="#kismet" data-id="kismet"><i style="background:linear-gradient(150deg,#ffa726,#e65100)"><img src="icons/kismet.webp" alt="" width="128" height="128"></i><span>Kısmet Fişi</span></a><a class="ic" href="#nrm" data-id="nrm"><i style="background:linear-gradient(150deg,#7e57c2,#311b92)"><img src="icons/nrm.webp" alt="" width="128" height="128"></i><span>NRM</span></a><a class="ic" href="#isine" data-id="isine"><i style="background:linear-gradient(150deg,#78909c,#263238)"><img src="icons/isine.webp" alt="" width="128" height="128"></i><span>İşine Bak</span></a><a class="ic" href="#developer-ol" data-id="developer-ol"><i style="background:linear-gradient(150deg,#29b6f6,#01579b)"><img src="icons/developer-ol.png" alt="" width="128" height="128"></i><span>Developer Ol</span></a></nav></div>
     </div>
   </div>
 </header>
@@ -124,10 +52,109 @@ h2{font-size:clamp(28px,3.4vw,38px)}
         <h2>Uygulamalar</h2>
         <p>Bir simgeye dokunursan ilgili karta gidersin.</p>
       </div>
-      <div class="chips" id="chips" role="group" aria-label="Kategoriye göre süz"></div>
+      <div class="chips" id="chips" role="group" aria-label="Kategoriye göre süz"><button class="chip" type="button" id="f-all" data-k="all" aria-pressed="true">Tümü</button><button class="chip" type="button" id="f-astro" data-k="astro" aria-pressed="false">Astroloji</button><button class="chip" type="button" id="f-oyun" data-k="oyun" aria-pressed="false">Oyun ve eğlence</button><button class="chip" type="button" id="f-manevi" data-k="manevi" aria-pressed="false">Manevi</button><button class="chip" type="button" id="f-sosyal" data-k="sosyal" aria-pressed="false">Sosyal</button><button class="chip" type="button" id="f-yasam" data-k="yasam" aria-pressed="false">Yaşam</button></div>
     </div>
-    <div class="cards" id="cards"></div>
-    <p class="note">Bilgiler 11 Aralık 2026'da App Store ve Google Play sayfalarından alındı; Esrarlı Akademi 29 Aralık 2026'da yenilendi. Fiyatlar Türkiye mağazasına göredir ve değişebilir.</p>
+    <div class="cards" id="cards">
+<article class="card" id="esrarli" data-g="astro">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#7b1fa2,#311b92)"><img src="icons/esrarli.webp" alt="" width="128" height="128"></div><div><h3><a href="esrarli-astroloji/">Esrarlı Astroloji</a></h3><p class="sub">Doğum haritası, rektifikasyon, sinastri</p></div></div>
+<p class="desc">Doğum haritanı farklı astroloji ekollerine göre Türkçe yorumlar. Doğum saati bulma (rektifikasyon), ilişki uyumu (sinastri) ve günlük gökyüzü bölümleri var.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Doğum bilgilerini gir; haritan telefonunda hesaplanır ve bilgilerin telefonda kalır.</li><li>Etkileşimli zodyak çarkında haritanı incele, istediğin ev sistemini seç.</li><li>Günlük gökyüzü bölümünde bugünün transitlerini, yeni ay, dolunay ve tutulmaları ücretsiz takip et.</li><li>Sinastri, rektifikasyon, saat sorusu gibi modülleri aç; özel analizler uygulama içi jetonla açılır.</li></ol></details>
+<div class="meta"><span><b>iPhone ve Android</b></span><span>Yaşam Tarzı</span><span>Ücretsiz, uygulama içi satın alma</span><span>Play puanı 5,0</span><span>100+ indirme</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/esrarl%C4%B1-akademi-astroloji/id6844914787">App Store'da aç</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.massalverse.app&amp;hl=tr">Google Play'de aç</a><a class="btn more" href="esrarli-astroloji/" aria-label="Esrarlı Astroloji sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="astrolog" data-g="astro">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#0f5c55,#06141f)"><img src="icons/esrarli.webp" alt="" width="128" height="128"></div><div><h3><a href="esrarli-akademi/">Esrarlı Akademi: Astroloji</a></h3><p class="sub">Astroloji okulu</p></div></div>
+<p class="desc">Doğum haritanı çıkarıp sembollerini adım adım okuyabileceğin bir astroloji uygulaması. Günün gökyüzü, sinastri, Sabian sembolleri, dönüş haritaları, BaZi ve I Ching tek uygulamada.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Doğum tarihini, saatini ve yerini gir; gezegenler, evler ve açılar tek çarkta önüne gelir.</li><li>Bir gezegene dokun, açıları vurgulansın; bir kalıba dokun, ne anlattığını oku.</li><li>Bugün Senin İçin bölümünde günlük transitleri, ay fazını, yeni ay, dolunay ve tutulmaları ücretsiz takip et.</li><li>Daha ayrıntılı analizler jetonla açılır; kaç jeton olduğu açmadan önce yazar.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Yaşam Tarzı</span><span>Ücretsiz, uygulama içi satın alma</span><span>100 jeton ₺299,99</span><span>Abonelik ve reklam yok</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/esrarl%C4%B1-akademi-astroloji/id6844914787">App Store'da aç</a><a class="btn more" href="esrarli-akademi/" aria-label="Esrarlı Akademi sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="muneccim-ol" data-g="astro">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#8e24aa,#1a0b3d)"><img src="icons/muneccim-ol.png" alt="" width="128" height="128"></div><div><h3><a href="muneccim-ol/">Müneccim Ol</a></h3><p class="sub">Osmanlı sarayında müneccimbaşı oyunu</p></div></div>
+<p class="desc">1577 İstanbul&#x27;unda yeni kurulan rasathanenin müneccimisin. Padişaha sefer günü, şehzadenin doğum vakti gibi konularda dönemin gerçek gökyüzüne bakarak tavsiye veriyorsun.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Huzura çık: padişahın, sadrazamın, kaptan-ı deryanın sorularını dinle.</li><li>Zayiçe kur: önümüzdeki on dört günün eşref saatine bak, en parlak günü seç.</li><li>Sefer: iki ordunun haritada karşılaşmasını izle. Kaybedilen seferin bedelini müneccimbaşı öder; yerine yeni bir karakter gelir.</li><li>Doğum: şehzadenin doğum vaktini padişahın yıldızına göre seç. Yıllar sonra tahta çıkan o olabilir.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Strateji ve simülasyon</span><span>İlk 3 gün ücretsiz</span><span>Tam oyun tek seferlik</span><span>Reklam ve abonelik yok</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/m%C3%BCneccim-ol/id6843703087">App Store'da aç</a><a class="btn more" href="muneccim-ol/" aria-label="Müneccim Ol sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="tatli" data-g="oyun">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#ec407a,#880e4f)"><img src="icons/tatli.webp" alt="" width="128" height="128"></div><div><h3><a href="tatli-sert/">Tatlı Sert</a></h3><p class="sub">Seçimli kısa aşk dizileri</p></div></div>
+<p class="desc">Yaklaşık üç dakikalık bölümlerden oluşan interaktif aşk dizileri. Seçimlerin hikâyeyi değiştiriyor; sahnelerin çoğu mesajlaşma ve aile grubu sohbetleri üzerinden akıyor.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Kütüphanedeki 12 diziden birini seç; her dizinin ilk bölümü ücretsiz, üyelik gerekmiyor.</li><li>Telefonun kamerası senin gözün olur; karakterler sana bakıp konuşur, mesajlar ve aile grubu ekranda akar.</li><li>Belli anlarda seçimini yap; hikâye verdiğin karara göre değişir.</li><li>Devamı için tek dizilik bilet, üçlü paket ya da hepsini açan paket al; kaldığın yer iCloud ile eşitlenir.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Rol Yapma</span><span>Ücretsiz, dizi paketleri satın alınabilir</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/tatl%C4%B1-sert/id6845123558">App Store'da aç</a><a class="btn more" href="tatli-sert/" aria-label="Tatlı Sert sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="kiz" data-g="sosyal">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#ff80ab,#d81b60)"><img src="icons/kiz.webp" alt="" width="128" height="128"></div><div><h3><a href="kiz-muhabbeti/">Kız Muhabbeti</a></h3><p class="sub">Kızlarınla kalp widget’ı</p></div></div>
+<p class="desc">Ruh halini arkadaşlarının ana ekranına widget olarak gönderiyorsun; onlar da hızlıca sarılma ya da cevap yolluyor. Buluşma planlama ve isteğe bağlı astroloji yorumları da var.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Kalbine bir ruh hali seç; kalp karakterinin yüzü ona göre değişir.</li><li>Arkadaşlarının ruh hali ana ekranındaki widget&#x27;ta görünür; widget&#x27;a dokunup sarılma, kahve daveti ya da &quot;buradayım&quot; gönder.</li><li>Kısır Partisi ile arkadaşlarını davet et, kimlerin geleceğini gör.</li><li>İstersen doğum bilgilerini ekleyip gökyüzü yorumları al. Ücretsiz sürümde 2 arkadaş var, Pro abonelikle sınır kalkar.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Sosyal Ağ</span><span>Ücretsiz, Pro aboneliği var</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/k%C4%B1z-muhabbeti/id6841584557">App Store'da aç</a><a class="btn more" href="kiz-muhabbeti/" aria-label="Kız Muhabbeti sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="tribun" data-g="sosyal">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#43a047,#1b5e20)"><img src="icons/tribun.webp" alt="" width="128" height="128"></div><div><h3><a href="tribun-kankam/">Tribün Kankam</a></h3><p class="sub">Kankanla maç günü widget’ı</p></div></div>
+<p class="desc">Taraftarlar maç günü durumunu tek dokunuşla arkadaşlarının ana ekranında paylaşıyor. Takım renginde temalar ve birlikte sürdürülen bir seri sayacı var.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Dört takım renginden birini seç; uygulama, widget ve simge o renge bürünür.</li><li>Takma adını seç ve sana özel tribün kodunu WhatsApp&#x27;tan kankalarına gönder; kayıt gerekmiyor.</li><li>Widget&#x27;tan uygulamayı açmadan statta mısın, izliyor musun, gol mü oldu paylaş.</li><li>Golde kankanı dürt. Paylaştığın her durum ortak tribün meşalesini büyütür, 8 gün yakılmazsa söner.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Sosyal Ağ</span><span>Ücretsiz, Tribün Pro aboneliği var</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/trib%C3%BCn-kankam/id6840928529">App Store'da aç</a><a class="btn more" href="tribun-kankam/" aria-label="Tribün Kankam sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="tespih" data-g="manevi">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#8d6e63,#3e2723)"><img src="icons/tespih.webp" alt="" width="128" height="128"></div><div><h3><a href="sesli-tespih/">Sesli Tespih</a></h3><p class="sub">Söyle, tespih aksın</p></div></div>
+<p class="desc">Sesli zikir ettikçe tane ilerleyip sayı artan dijital tespih. Esmaül Hüsna ve kendi hedeflerin için sayar, ekran kilitliyken de çalışır ve verileri yalnızca telefonda tutar.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Mikrofona dokun ve zikrini sesli söyle; tanınan her tekrarda bir tane kayar, sayı artar.</li><li>Hazır zikirlerden birini seç ve hedefini belirle: 33, 99, 100, 1000 ya da istediğin sayı.</li><li>İstersen tanelere dokunarak ya da parmağını aşağı kaydırarak say; ekran kilitliyken de sayar.</li><li>Sayacı ve geçmişi Ayarlar&#x27;dan sıfırla. Tek seferlik Pro ile yeni tespih taşları ve haftalık grafik açılır.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Yaşam Tarzı</span><span>Ücretsiz</span><span>Pro tek seferlik ₺99,99</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/sesli-tespih/id6839939655">App Store'da aç</a><a class="btn more" href="sesli-tespih/" aria-label="Sesli Tespih sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="esma" data-g="manevi">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#26a69a,#004d40)"><img src="icons/esma.webp" alt="" width="128" height="128"></div><div><h3><a href="esma-tasi/">Esma Taşı</a></h3><p class="sub">99 İsmi anlamıyla ezberle</p></div></div>
+<p class="desc">Esmaül Hüsna&#x27;yı anlamlarıyla ezberleten bir taş oyunu. 5x5 tahtada gösterilen anlama uyan taşı buluyorsun; kaçırdığın isimler tekrar turunda geri geliyor.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Her bölüm 11 ismi anlamlarıyla tanıtarak başlar.</li><li>Ekranın üstünde bir anlam çıkar; 5x5 tahtada ona uyan taşı bul ve parlayan komşu kareye ya da altın hedef kareye taşı.</li><li>Yanlış taşa dokunursan onun anlamını ve ipucu görürsün; taşa basılı tutunca ismin Arapça yazılışı çıkar.</li><li>Kaçırdığın isimler tekrar sorulur. İlk iki bölüm ücretsiz, gerisi tek seferlik Tam Sürüm ile açılır.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Yaşam Tarzı</span><span>İlk 22 isim ücretsiz</span><span>Tam sürüm ₺299,99</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/esma-ta%C5%9F%C4%B1/id6840545124">App Store'da aç</a><a class="btn more" href="esma-tasi/" aria-label="Esma Taşı sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="kismet" data-g="oyun">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#ffa726,#e65100)"><img src="icons/kismet.webp" alt="" width="128" height="128"></div><div><h3><a href="kismet-fisi/">Kısmet Fişi</a></h3><p class="sub">Ayını kapat, kuponunu al</p></div></div>
+<p class="desc">Yedi kısa soruyu cevaplıyorsun, yılın fiş gibi basılıyor ve yeni yıl için bir kupon çıkıyor. Hedef koyup ulaştığında Instagram hikâyende paylaşabileceğin bir başarı fişi alıyorsun.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Yedi kısa soruyu cevapla: en çok nereye para harcadın, kaç kez &quot;yarın başlarım&quot; dedin, yılın kelimen ne gibi.</li><li>Makine cevaplarını fiş olarak basar ve yeni dönem için bir kısmet kuponu verir; aylık ya da yıllık fiş alabilirsin.</li><li>Kendi hedefini yaz ya da önerilerden birini seç.</li><li>Hedefine ulaşınca makine başarı fişi basar; onu Instagram hikâyende paylaşabilirsin.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Eğlence</span><span>Tamamen ücretsiz</span><span>Reklam ve hesap yok</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/k%C4%B1smet-fi%C5%9Fi-hedef-ve-y%C4%B1l-fi%C5%9Fi/id6835936019">App Store'da aç</a><a class="btn more" href="kismet-fisi/" aria-label="Kısmet Fişi sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="nrm" data-g="oyun">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#7e57c2,#311b92)"><img src="icons/nrm.webp" alt="" width="128" height="128"></div><div><h3><a href="nrm-no-regret-machine/">NRM – No Regret Machine</a></h3><p class="sub">Pişmansızlık Makinesi</p></div></div>
+<p class="desc">Bir kararını beş soruyla makineden geçiriyorsun, cevapların pişmanlık riskiyle birlikte fiş olarak çıkıyor. Haftalar sonra nasıl hissettiğini soruyor ve zamanla örüntülerini gösteriyor.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Kolu çek ve kararınla ilgili beş kısa soruyu cevapla.</li><li>Makine cevaplarını, pişmanlık riski değerlendirmesiyle birlikte fiş olarak basar.</li><li>Yapmak, beklemek ya da vazgeçmek arasında kararı sen verirsin; makine senin yerine seçmez.</li><li>Haftalar sonra nasıl hissettiğini sorar; beş dönüşten sonra kendi örüntülerini görürsün.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Eğlence</span><span>Tek seferlik ₺99,99</span><span>Çevrimdışı, abonelik yok</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/nrm-no-regret-machine/id6835764949">App Store'da aç</a><a class="btn more" href="nrm-no-regret-machine/" aria-label="NRM sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="isine" data-g="yasam">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#78909c,#263238)"><img src="icons/isine.webp" alt="" width="128" height="128"></div><div><h3><a href="isine-bak/">İşine Bak: Sınır &amp; Odak</a></h3><p class="sub">Sınırlar ve odak, çevrimdışı</p></div></div>
+<p class="desc">Evlilik, para, kilo gibi özel sorulara hazır ve esprili cevaplar veriyor. Seçtiğin uygulamaları engelleyen bir odak sayacı, sınır koyma dersleri ve haftalık rapor da içinde.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Evlilik, çocuk, para, iş ya da kilo gibi bir konu seç; o konudaki sorulara hazır cevaplar gelsin.</li><li>Ya da kendi sorunu yaz, kimin sorduğunu seç ve duruma uygun cevap önerileri al.</li><li>Beğendiğin cevabı kopyala ya da kart olarak paylaş.</li><li>Odak bölümünde güne en fazla üç küçük hedef koy ve odak sayacını kullan.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Yaşam Tarzı</span><span>Ücretsiz</span><span>Pro tek seferlik ₺99,99</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/i-%C5%9Fine-bak-s%C4%B1n%C4%B1r-odak/id6837917414">App Store'da aç</a><a class="btn more" href="isine-bak/" aria-label="İşine Bak sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="developer-ol" data-g="oyun">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#29b6f6,#01579b)"><img src="icons/developer-ol.png" alt="" width="128" height="128"></div><div><h3><a href="developer-ol/">Developer Ol</a></h3><p class="sub">Bağımsız geliştirici olma oyunu</p></div></div>
+<p class="desc">Gecekonduda eski bir telefon ve ikinci el bir bilgisayarla başlıyorsun. Uygulamanı yapıp yayınlıyor, reklamla büyütüyor; gecekondudan akıllı eve, oradan yurt dışına uzanıyorsun.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Kütüphaneleri gez, kaynak topla, fikrini olgunlaştır.</li><li>Bilgisayarın başına otur, kodla, tasarla, incelemeye gönder.</li><li>Doğru başlık, alt başlık ve anahtar kelimelerle sıralamada yüksel.</li><li>Gecekondu bölümü ücretsiz; akıllı ev, arabalar ve yurt dışı bölümleri tek seferlik Tam Sürüm ile açılır.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Simülasyon ve strateji</span><span>Ücretsiz başlangıç</span><span>Tam sürüm tek seferlik</span><span>Reklam ve abonelik yok</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/developer-ol/id6843974360">App Store'da aç</a><a class="btn more" href="developer-ol/" aria-label="Developer Ol sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="siper-hatti" data-g="oyun">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#689f38,#1b3a0f)"><img src="icons/siper-hatti.png" alt="" width="128" height="128"></div><div><h3><a href="siper-hatti/">Siper Hattı</a></h3><p class="sub">Tek dokunuşla siper savunma oyunu</p></div></div>
+<p class="desc">Tek dokunuşla oynanan, kısa ve tekrar tekrar oynanabilen bir savunma oyunu. Dört farklı cephede dalga dalga gelen düşmana karşı siperini tutuyorsun.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>Bir alana dokun, askerlerin ateş etsin; sipere dokun, askerin siper alsın.</li><li>Kırmızı uyarı şeridi ve düdük topçu atışının geldiğini gösterir; zamanında siper alırsan askerin kurtulur.</li><li>Ormanlık Sırt, Çamurlu Vadi, Karlı Geçit ve fişeklerle aydınlanan gece baskınında ağaç ve kaya arkasındaki düşmanlara, keskin nişancılara dikkat et.</li><li>Her dalgadan sonra 3 destek kartından birini seç, kartları birleştirerek kendi taktiğini kur.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Strateji ve aksiyon</span><span>Tek seferlik ₺149,99</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/siper-hatt%C4%B1/id6846736374">App Store'da aç</a><a class="btn more" href="siper-hatti/" aria-label="Siper Hattı sayfası">Ayrıntılar</a></div>
+</article>
+<article class="card" id="uzay-macerasi" data-g="oyun">
+<div class="top"><div class="tile" style="background:linear-gradient(150deg,#3949ab,#0b0b2e)"><img src="icons/uzay-macerasi.png" alt="" width="128" height="128"></div><div><h3><a href="uzay-macerasi/">Uzay Macerası</a></h3><p class="sub">Ay&#x27;dan Satürn&#x27;e uzay kayağı</p></div></div>
+<p class="desc">Sevimli bir astronotla oynanan 3D uzay snowboard oyunu. Ay&#x27;ın zirvesinden kayıp Mars&#x27;ta göktaşlarını atlıyor, Europa&#x27;da buz raylarında kayıyor, Satürn&#x27;ün altındaki Atlantis köyüne iniyorsun.</p>
+<details class="how"><summary>Nasıl kullanılır?</summary><ol><li>İlk açılışta astronotun için pembe ya da mavi kostüm seç.</li><li>Ekranın sol ya da sağ yarısına dokunarak yerde yön ver, havada 360 derece dön; ZIPLA ile rampalardan havalan.</li><li>Spin, uzun uçuş, kusursuz iniş ve ray kaymasını art arda yaparak x5 çarpana ulaş.</li><li>Macera, Zamana Karşı ya da Zen modunu seç. Ay ücretsiz; Mars, Jüpiter ve Satürn tek seferlik Tam Sürüm ile açılır.</li></ol></details>
+<div class="meta"><span><b>iPhone</b></span><span>Aksiyon</span><span>Ay dünyası ücretsiz</span><span>Tam sürüm tek seferlik</span><span>Reklam ve abonelik yok</span></div>
+<div class="btns"><a class="btn" href="https://apps.apple.com/tr/app/uzay-maceras%C4%B1/id6848103999">App Store'da aç</a><a class="btn more" href="uzay-macerasi/" aria-label="Uzay Macerası sayfası">Ayrıntılar</a></div>
+</article>
+    </div>
+    <p class="note">Bilgiler Aralık 2026'da App Store ve Google Play sayfalarından alındı. Fiyatlar Türkiye mağazasına göredir ve değişebilir.</p>
   </div>
 </main>
 
@@ -146,55 +173,11 @@ h2{font-size:clamp(28px,3.4vw,38px)}
 
 <script>
 {
-const G={
- wheel:'<circle cx="12" cy="12" r="9" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4" stroke="#fff" stroke-width="1" opacity=".7"/>',
- comet:'<circle cx="16" cy="8" r="4" fill="#fff"/><path d="M13 11L3 21M12 8.5L4 14M15.5 12L10 20" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".85"/>',
- drama:'<path d="M4 5h16v10H10l-5 4v-4H4z" fill="#fff"/><path d="M12 13s-3.5-2-3.5-4a1.8 1.8 0 013.5-.6 1.8 1.8 0 013.5.6c0 2-3.5 4-3.5 4z" fill="#c2185b"/>',
- heart:'<path d="M12 20s-8-4.8-8-10.2A4.3 4.3 0 0112 7.3a4.3 4.3 0 018 2.5C20 15.2 12 20 12 20z" fill="#fff"/>',
- ball:'<circle cx="12" cy="12" r="9" fill="#fff"/><path d="M12 8l3 2.2-1.1 3.5h-3.8L9 10.2z" fill="#1b5e20"/><path d="M12 3v5M15 10.2l4.5-1.6M13.9 13.7l2.6 4M10.1 13.7l-2.6 4M9 10.2L4.5 8.6" stroke="#1b5e20" stroke-width="1.3"/>',
- stone:'<path d="M12 3l8 4.6v8.8L12 21l-8-4.6V7.6z" fill="#fff"/><path d="M12 3v18M4 7.6l16 8.8M20 7.6L4 16.4" stroke="#00695c" stroke-width="1" opacity=".5"/>',
- beads:'<g fill="#fff"><circle cx="12" cy="4" r="1.8"/><circle cx="17.7" cy="6.3" r="1.8"/><circle cx="20" cy="12" r="1.8"/><circle cx="17.7" cy="17.7" r="1.8"/><circle cx="12" cy="20" r="1.8"/><circle cx="6.3" cy="17.7" r="1.8"/><circle cx="4" cy="12" r="1.8"/><circle cx="6.3" cy="6.3" r="1.8"/></g>',
- receipt:'<path d="M6 3h12v18l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5L6 21z" fill="#fff"/><path d="M9 8h6M9 11h6M9 14h4" stroke="#e65100" stroke-width="1.6" stroke-linecap="round"/>',
- machine:'<rect x="4" y="9" width="16" height="9" rx="2" fill="#fff"/><path d="M7 9V4h10v5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8 18v3h8v-3" fill="#fff"/><circle cx="16.5" cy="12.5" r="1.3" fill="#4527a0"/>',
- shield:'<path d="M12 3l8 3v6c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V6z" fill="#fff"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>'
-};
-const A=/*APPS_START*/[
-{"id": "esrarli", "n": "Esrarlı Astroloji", "s": "Doğum haritası, rektifikasyon, sinastri", "c": "Yaşam Tarzı", "g": "astro", "p": "android", "ic": "wheel", "bg": "linear-gradient(150deg,#7b1fa2,#311b92)", "d": "Doğum haritanı farklı astroloji ekollerine göre Türkçe yorumlar. Doğum saati bulma (rektifikasyon), ilişki uyumu (sinastri) ve günlük gökyüzü bölümleri var.", "m": ["Ücretsiz, uygulama içi satın alma", "Play puanı 5,0", "100+ indirme"], "u": "https://play.google.com/store/apps/details?id=com.massalverse.app&hl=tr", "top": true, "img": "icons/esrarli.webp", "h": ["Doğum bilgilerini gir; haritan telefonunda hesaplanır ve bilgilerin telefonda kalır.", "Etkileşimli zodyak çarkında haritanı incele, istediğin ev sistemini seç.", "Günlük gökyüzü bölümünde bugünün transitlerini, yeni ay, dolunay ve tutulmaları ücretsiz takip et.", "Sinastri, rektifikasyon, saat sorusu gibi modülleri aç; özel analizler uygulama içi jetonla açılır."], "ios": "https://apps.apple.com/tr/app/esrarl%C4%B1-akademi-astroloji/id6844914787"},
-{"id": "astrolog", "n": "Esrarlı Akademi: Astroloji", "s": "Astroloji okulu", "c": "Yaşam Tarzı", "g": "astro", "p": "ios", "ic": "wheel", "bg": "linear-gradient(150deg,#0f5c55,#06141f)", "d": "Doğum haritanı çıkarıp sembollerini adım adım okuyabileceğin bir astroloji uygulaması. Günün gökyüzü, sinastri, Sabian sembolleri, dönüş haritaları, BaZi ve I Ching tek uygulamada.", "m": ["Ücretsiz, uygulama içi satın alma", "100 jeton ₺299,99", "Abonelik ve reklam yok"], "u": "https://apps.apple.com/tr/app/esrarl%C4%B1-akademi-astroloji/id6844914787", "tid": 6844914787, "top": true, "img": "icons/esrarli.webp", "h": ["Doğum tarihini, saatini ve yerini gir; gezegenler, evler ve açılar tek çarkta önüne gelir.", "Bir gezegene dokun, açıları vurgulansın; bir kalıba dokun, ne anlattığını oku.", "Bugün Senin İçin bölümünde günlük transitleri, ay fazını, yeni ay, dolunay ve tutulmaları ücretsiz takip et.", "Daha ayrıntılı analizler jetonla açılır; kaç jeton olduğu açmadan önce yazar."]},
-{"id": "tatli", "n": "Tatlı Sert", "s": "Seçimli kısa aşk dizileri", "c": "Rol Yapma", "g": "oyun", "p": "ios", "ic": "drama", "bg": "linear-gradient(150deg,#ec407a,#880e4f)", "d": "Yaklaşık üç dakikalık bölümlerden oluşan interaktif aşk dizileri. Seçimlerin hikâyeyi değiştiriyor; sahnelerin çoğu mesajlaşma ve aile grubu sohbetleri üzerinden akıyor.", "m": ["Ücretsiz, dizi paketleri satın alınabilir"], "u": "https://apps.apple.com/us/app/tatl%C4%B1-sert/id6845123558", "tid": 6845123558, "img": "icons/tatli.webp", "h": ["Kütüphanedeki 12 diziden birini seç; her dizinin ilk bölümü ücretsiz, üyelik gerekmiyor.", "Telefonun kamerası senin gözün olur; karakterler sana bakıp konuşur, mesajlar ve aile grubu ekranda akar.", "Belli anlarda seçimini yap; hikâye verdiğin karara göre değişir.", "Devamı için tek dizilik bilet, üçlü paket ya da hepsini açan paket al; kaldığın yer iCloud ile eşitlenir."]},
-{"id": "kiz", "n": "Kız Muhabbeti", "s": "Kızlarınla kalp widget’ı", "c": "Sosyal Ağ", "g": "sosyal", "p": "ios", "ic": "heart", "bg": "linear-gradient(150deg,#ff80ab,#d81b60)", "d": "Ruh halini arkadaşlarının ana ekranına widget olarak gönderiyorsun; onlar da hızlıca sarılma ya da cevap yolluyor. Buluşma planlama ve isteğe bağlı astroloji yorumları da var.", "m": ["Ücretsiz, Pro aboneliği var"], "u": "https://apps.apple.com/us/app/k%C4%B1z-muhabbeti/id6841584557", "tid": 6841584557, "img": "icons/kiz.webp", "h": ["Kalbine bir ruh hali seç; kalp karakterinin yüzü ona göre değişir.", "Arkadaşlarının ruh hali ana ekranındaki widget'ta görünür; widget'a dokunup sarılma, kahve daveti ya da \"buradayım\" gönder.", "Kız Gecesi ile arkadaşlarını davet et, kimlerin geleceğini gör.", "İstersen doğum bilgilerini ekleyip gökyüzü yorumları al. Ücretsiz sürümde 2 arkadaş var, Pro abonelikle sınır kalkar."]},
-{"id": "tribun", "n": "Tribün Kankam", "s": "Kankanla maç günü widget’ı", "c": "Sosyal Ağ", "g": "sosyal", "p": "ios", "ic": "ball", "bg": "linear-gradient(150deg,#43a047,#1b5e20)", "d": "Taraftarlar maç günü durumunu tek dokunuşla arkadaşlarının ana ekranında paylaşıyor. Takım renginde temalar ve birlikte sürdürülen bir seri sayacı var.", "m": ["Ücretsiz, Tribün Pro aboneliği var"], "u": "https://apps.apple.com/us/app/trib%C3%BCn-kankam/id6840928529", "tid": 6840928529, "img": "icons/tribun.webp", "h": ["Dört takım renginden birini seç; uygulama, widget ve simge o renge bürünür.", "Takma adını seç ve sana özel tribün kodunu WhatsApp'tan kankalarına gönder; kayıt gerekmiyor.", "Widget'tan uygulamayı açmadan statta mısın, izliyor musun, gol mü oldu paylaş.", "Golde kankanı dürt. Paylaştığın her durum ortak tribün meşalesini büyütür, 8 gün yakılmazsa söner."]},
-{"id": "tespih", "n": "Sesli Tespih", "s": "Söyle, tespih aksın", "c": "Yaşam Tarzı", "g": "manevi", "p": "ios", "ic": "beads", "bg": "linear-gradient(150deg,#8d6e63,#3e2723)", "d": "Sesli zikir ettikçe tane ilerleyip sayı artan dijital tespih. Esmaül Hüsna ve kendi hedeflerin için sayar, ekran kilitliyken de çalışır ve verileri yalnızca telefonda tutar.", "m": ["Ücretsiz", "Pro tek seferlik ₺99,99"], "u": "https://apps.apple.com/us/app/sesli-tespih/id6839939655", "tid": 6839939655, "img": "icons/tespih.webp", "h": ["Mikrofona dokun ve zikrini sesli söyle; tanınan her tekrarda bir tane kayar, sayı artar.", "Hazır zikirlerden birini seç ve hedefini belirle: 33, 99, 100, 1000 ya da istediğin sayı.", "İstersen tanelere dokunarak ya da parmağını aşağı kaydırarak say; ekran kilitliyken de sayar.", "Sayacı ve geçmişi Ayarlar'dan sıfırla. Tek seferlik Pro ile yeni tespih taşları ve haftalık grafik açılır."]},
-{"id": "esma", "n": "Esma Taşı", "s": "99 İsmi anlamıyla ezberle", "c": "Yaşam Tarzı", "g": "manevi", "p": "ios", "ic": "stone", "bg": "linear-gradient(150deg,#26a69a,#004d40)", "d": "Esmaül Hüsna'yı anlamlarıyla ezberleten bir taş oyunu. 5x5 tahtada gösterilen anlama uyan taşı buluyorsun; kaçırdığın isimler tekrar turunda geri geliyor.", "m": ["İlk 22 isim ücretsiz", "Tam sürüm ₺299,99"], "u": "https://apps.apple.com/us/app/esma-ta%C5%9F%C4%B1/id6840545124", "tid": 6840545124, "img": "icons/esma.webp", "h": ["Her bölüm 11 ismi anlamlarıyla tanıtarak başlar.", "Ekranın üstünde bir anlam çıkar; 5x5 tahtada ona uyan taşı bul ve parlayan komşu kareye ya da altın hedef kareye taşı.", "Yanlış taşa dokunursan onun anlamını ve ipucu görürsün; taşa basılı tutunca ismin Arapça yazılışı çıkar.", "Kaçırdığın isimler tekrar sorulur. İlk iki bölüm ücretsiz, gerisi tek seferlik Tam Sürüm ile açılır."]},
-{"id": "kismet", "n": "Kısmet Fişi", "s": "Ayını kapat, kuponunu al", "c": "Eğlence", "g": "oyun", "p": "ios", "ic": "receipt", "bg": "linear-gradient(150deg,#ffa726,#e65100)", "d": "Yedi kısa soruyu cevaplıyorsun, yılın fiş gibi basılıyor ve yeni yıl için bir kupon çıkıyor. Hedef koyup ulaştığında Instagram hikâyende paylaşabileceğin bir başarı fişi alıyorsun.", "m": ["Tamamen ücretsiz", "Reklam ve hesap yok"], "u": "https://apps.apple.com/us/app/k%C4%B1smet-fi%C5%9Fi-hedef-ve-y%C4%B1l-fi%C5%9Fi/id6835936019", "tid": 6835936019, "img": "icons/kismet.webp", "h": ["Yedi kısa soruyu cevapla: en çok nereye para harcadın, kaç kez \"yarın başlarım\" dedin, yılın kelimen ne gibi.", "Makine cevaplarını fiş olarak basar ve yeni dönem için bir kısmet kuponu verir; aylık ya da yıllık fiş alabilirsin.", "Kendi hedefini yaz ya da önerilerden birini seç.", "Hedefine ulaşınca makine başarı fişi basar; onu Instagram hikâyende paylaşabilirsin."]},
-{"id": "nrm", "n": "NRM – No Regret Machine", "s": "Pişmansızlık Makinesi", "c": "Eğlence", "g": "oyun", "p": "ios", "ic": "machine", "bg": "linear-gradient(150deg,#7e57c2,#311b92)", "d": "Bir kararını beş soruyla makineden geçiriyorsun, cevapların pişmanlık riskiyle birlikte fiş olarak çıkıyor. Haftalar sonra nasıl hissettiğini soruyor ve zamanla örüntülerini gösteriyor.", "m": ["Tek seferlik ₺99,99", "Çevrimdışı, abonelik yok"], "u": "https://apps.apple.com/tr/app/nrm-no-regret-machine/id6835764949?l=tr", "tid": 6835764949, "img": "icons/nrm.webp", "h": ["Kolu çek ve kararınla ilgili beş kısa soruyu cevapla.", "Makine cevaplarını, pişmanlık riski değerlendirmesiyle birlikte fiş olarak basar.", "Yapmak, beklemek ya da vazgeçmek arasında kararı sen verirsin; makine senin yerine seçmez.", "Haftalar sonra nasıl hissettiğini sorar; beş dönüşten sonra kendi örüntülerini görürsün."]},
-{"id": "isine", "n": "İşine Bak: Sınır & Odak", "s": "Sınırlar ve odak, çevrimdışı", "c": "Yaşam Tarzı", "g": "yasam", "p": "ios", "ic": "shield", "bg": "linear-gradient(150deg,#78909c,#263238)", "d": "Evlilik, para, kilo gibi özel sorulara hazır ve esprili cevaplar veriyor. Seçtiğin uygulamaları engelleyen bir odak sayacı, sınır koyma dersleri ve haftalık rapor da içinde.", "m": ["Ücretsiz", "Pro tek seferlik ₺99,99"], "u": "https://apps.apple.com/us/app/i-%C5%9Fine-bak-s%C4%B1n%C4%B1r-odak/id6837917414", "tid": 6837917414, "img": "icons/isine.webp", "h": ["Evlilik, çocuk, para, iş ya da kilo gibi bir konu seç; o konudaki sorulara hazır cevaplar gelsin.", "Ya da kendi sorunu yaz, kimin sorduğunu seç ve duruma uygun cevap önerileri al.", "Beğendiğin cevabı kopyala ya da kart olarak paylaş.", "Odak bölümünde güne en fazla üç küçük hedef koy ve odak sayacını kullan."]},
-{"id": "developer-ol", "n": "Developer Ol", "s": "Bağımsız geliştirici olma oyunu", "c": "Simülasyon ve strateji", "g": "oyun", "p": "ios", "ic": "wheel", "bg": "linear-gradient(150deg,#29b6f6,#01579b)", "d": "Gecekonduda eski bir telefon ve ikinci el bir bilgisayarla başlıyorsun. Uygulamanı yapıp yayınlıyor, reklamla büyütüyor; gecekondudan akıllı eve, oradan yurt dışına uzanıyorsun.", "m": ["Ücretsiz başlangıç", "Tam sürüm tek seferlik", "Reklam ve abonelik yok"], "u": "https://apps.apple.com/tr/app/developer-ol/id6843974360", "tid": 6843974360, "top": false, "img": "icons/developer-ol.png", "h": ["Kütüphaneleri gez, kaynak topla, fikrini olgunlaştır.", "Bilgisayarın başına otur, kodla, tasarla, incelemeye gönder.", "Doğru başlık, alt başlık ve anahtar kelimelerle sıralamada yüksel.", "Gecekondu bölümü ücretsiz; akıllı ev, arabalar ve yurt dışı bölümleri tek seferlik Tam Sürüm ile açılır."]},
-{"id": "muneccim-ol", "n": "Müneccim Ol", "s": "Osmanlı sarayında müneccimbaşı oyunu", "c": "Strateji ve simülasyon", "g": "astro", "p": "ios", "ic": "wheel", "bg": "linear-gradient(150deg,#8e24aa,#1a0b3d)", "d": "1577 İstanbul'unda yeni kurulan rasathanenin müneccimisin. Padişaha sefer günü, şehzadenin doğum vakti gibi konularda dönemin gerçek gökyüzüne bakarak tavsiye veriyorsun.", "m": ["İlk 3 gün ücretsiz", "Tam oyun tek seferlik", "Reklam ve abonelik yok"], "u": "https://apps.apple.com/tr/app/m%C3%BCneccim-ol/id6843703087", "tid": 6843703087, "top": true, "img": "icons/muneccim-ol.png", "h": ["Huzura çık: padişahın, sadrazamın, kaptan-ı deryanın sorularını dinle.", "Zayiçe kur: önümüzdeki on dört günün eşref saatine bak, en parlak günü seç.", "Sefer: iki ordunun haritada karşılaşmasını izle. Kaybedilen seferin bedelini müneccimbaşı öder; yerine yeni bir karakter gelir.", "Doğum: şehzadenin doğum vaktini padişahın yıldızına göre seç. Yıllar sonra tahta çıkan o olabilir."]},
-{"id": "siper-hatti", "n": "Siper Hattı", "s": "Tek dokunuşla siper savunma oyunu", "c": "Strateji ve aksiyon", "g": "oyun", "p": "ios", "ic": "wheel", "bg": "linear-gradient(150deg,#689f38,#1b3a0f)", "d": "Tek dokunuşla oynanan, kısa ve tekrar tekrar oynanabilen bir savunma oyunu. Dört farklı cephede dalga dalga gelen düşmana karşı siperini tutuyorsun.", "m": ["Tek seferlik ₺149,99"], "u": "https://apps.apple.com/tr/app/siper-hatt%C4%B1/id6846736374", "tid": 6846736374, "top": false, "img": "icons/siper-hatti.png", "h": ["Bir alana dokun, askerlerin ateş etsin; sipere dokun, askerin siper alsın.", "Kırmızı uyarı şeridi ve düdük topçu atışının geldiğini gösterir; zamanında siper alırsan askerin kurtulur.", "Ormanlık Sırt, Çamurlu Vadi, Karlı Geçit ve fişeklerle aydınlanan gece baskınında ağaç ve kaya arkasındaki düşmanlara, keskin nişancılara dikkat et.", "Her dalgadan sonra 3 destek kartından birini seç, kartları birleştirerek kendi taktiğini kur."]},
-{"id": "uzay-macerasi", "n": "Uzay Macerası", "s": "Ay'dan Satürn'e uzay kayağı", "c": "Aksiyon", "g": "oyun", "p": "ios", "ic": "wheel", "bg": "linear-gradient(150deg,#3949ab,#0b0b2e)", "d": "Sevimli bir astronotla oynanan 3D uzay snowboard oyunu. Ay'ın zirvesinden kayıp Mars'ta göktaşlarını atlıyor, Europa'da buz raylarında kayıyor, Satürn'ün altındaki Atlantis köyüne iniyorsun.", "m": ["Ay dünyası ücretsiz", "Tam sürüm tek seferlik", "Reklam ve abonelik yok"], "u": "https://apps.apple.com/tr/app/uzay-maceras%C4%B1/id6848103999", "tid": 6848103999, "top": false, "img": "icons/uzay-macerasi.png", "h": ["İlk açılışta astronotun için pembe ya da mavi kostüm seç.", "Ekranın sol ya da sağ yarısına dokunarak yerde yön ver, havada 360 derece dön; ZIPLA ile rampalardan havalan.", "Spin, uzun uçuş, kusursuz iniş ve ray kaymasını art arda yaparak x5 çarpana ulaş.", "Macera, Zamana Karşı ya da Zen modunu seç. Ay ücretsiz; Mars, Jüpiter ve Satürn tek seferlik Tam Sürüm ile açılır."]}
-]/*APPS_END*/;
-A.sort((x,y)=>(y.top?1:0)-(x.top?1:0));
-document.getElementById('n-all').textContent=A.length;document.getElementById('n-ios').textContent=A.filter(a=>a.p==='ios').length;document.getElementById('n-and').textContent=A.filter(a=>a.p==='android').length;
-const F=[['all','Tümü'],['astro','Astroloji'],['oyun','Oyun ve eğlence'],['manevi','Manevi'],['sosyal','Sosyal'],['yasam','Yaşam']];
-const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const icon=a=>`<img src="${esc(a.img||"icons/"+a.id+".webp")}" alt="" width="128" height="128">`;
-const short=n=>n.split(/[:–]/)[0].trim();
-document.getElementById('home').innerHTML=A.slice(0,12).map(a=>`<a class="ic" href="#${a.id}" data-id="${a.id}"><i style="background:${a.bg}">${icon(a)}</i><span>${esc(short(a.n))}</span></a>`).join('');
-const plat=a=>a.p==='ios'?['App Store\'da aç','iPhone']:['Google Play\'de aç',a.ios?'iPhone ve Android':'Android'];
-document.getElementById('cards').innerHTML=A.map(a=>{const [b,pl]=plat(a);return `<article class="card" id="${a.id}" data-g="${a.g}${a.ic==='comet'?' astro':''}">
-<div class="top"><div class="tile" style="background:${a.bg}">${icon(a)}</div><div><h3>${esc(a.n)}</h3><p class="sub">${esc(a.s)}</p></div></div>
-<p class="desc">${esc(a.d)}</p>
-${a.h&&a.h.length?`<details class="how"><summary>Nasıl kullanılır?</summary><ol>${a.h.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></details>`:''}
-<div class="meta"><span><b>${pl}</b></span><span>${esc(a.c)}</span>${a.m.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
-${a.ios?`<a class="btn" href="${esc(a.ios)}">App Store'da aç</a>
-`:''}<a class="btn" href="${esc(a.u)}">${b}</a></article>`}).join('');
-const chips=document.getElementById('chips');
-chips.innerHTML=F.map(([k,l],i)=>`<button class="chip" type="button" id="f-${k}" data-k="${k}" aria-pressed="${i===0}">${l}</button>`).join('');
+const chips=document.getElementById('chips'),home=document.getElementById('home');
 const cards=[...document.querySelectorAll('.card')];
-const filt=k=>{for(const b of chips.children)b.setAttribute('aria-pressed',b.dataset.k===k);for(const c of cards)c.hidden=!(k==='all'||c.dataset.g.split(' ').includes(k))};
+const filt=k=>{for(const b of chips.children)b.setAttribute('aria-pressed',b.dataset.k===k);for(const c of cards)c.hidden=!(k==='all'||c.dataset.g===k)};
 chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)filt(b.dataset.k)});
-document.getElementById('home').addEventListener('click',e=>{const l=e.target.closest('.ic');if(!l)return;e.preventDefault();filt('all');const c=document.getElementById(l.dataset.id);c.scrollIntoView({block:'center'});c.classList.remove('hit');void c.offsetWidth;c.classList.add('hit')});
+home.addEventListener('click',e=>{const l=e.target.closest('.ic');if(!l)return;e.preventDefault();filt('all');const c=document.getElementById(l.dataset.id);c.scrollIntoView({block:'center'});c.classList.remove('hit');void c.offsetWidth;c.classList.add('hit')});
 }
 </script>
 </body>

@@ -1,0 +1,575 @@
+[
+ {
+  "id": "esrarli",
+  "n": "Esrarlı Astroloji",
+  "s": "Doğum haritası, rektifikasyon, sinastri",
+  "c": "Yaşam Tarzı",
+  "g": "astro",
+  "p": "android",
+  "ic": "wheel",
+  "bg": "linear-gradient(150deg,#7b1fa2,#311b92)",
+  "d": "Doğum haritanı farklı astroloji ekollerine göre Türkçe yorumlar. Doğum saati bulma (rektifikasyon), ilişki uyumu (sinastri) ve günlük gökyüzü bölümleri var.",
+  "m": [
+   "Ücretsiz, uygulama içi satın alma",
+   "Play puanı 5,0",
+   "100+ indirme"
+  ],
+  "u": "https://play.google.com/store/apps/details?id=com.massalverse.app&hl=tr",
+  "top": true,
+  "img": "icons/esrarli.webp",
+  "h": [
+   "Doğum bilgilerini gir; haritan telefonunda hesaplanır ve bilgilerin telefonda kalır.",
+   "Etkileşimli zodyak çarkında haritanı incele, istediğin ev sistemini seç.",
+   "Günlük gökyüzü bölümünde bugünün transitlerini, yeni ay, dolunay ve tutulmaları ücretsiz takip et.",
+   "Sinastri, rektifikasyon, saat sorusu gibi modülleri aç; özel analizler uygulama içi jetonla açılır."
+  ],
+  "ios": "https://apps.apple.com/tr/app/esrarl%C4%B1-akademi-astroloji/id6844914787",
+  "slug": "esrarli-astroloji",
+  "title": "Esrarlı Astroloji: doğum haritası uygulaması | Esra Tahtalı",
+  "md": "Esrarlı Astroloji, doğum haritanı telefonunda hesaplayıp Türkçe açıklayan Android uygulaması. Sinastri, rektifikasyon, Sabian sembolleri ve günlük gökyüzü.",
+  "b": [
+   "Esrarlı Astroloji, Esra Tahtalı'nın geliştirdiği Türkçe astroloji uygulaması. Doğum tarihini, saatini ve yerini girdiğinde haritanı telefonunda hesaplar; gezegenleri, evleri ve açıları tek çarkta gösterir ve farklı astroloji ekollerine göre açıklar.",
+   "Android sürümü Google Play'de Esrarlı Astroloji adıyla yer alıyor. iPhone için olan uygulamanın adı Esrarlı Akademi: Astroloji.",
+   "Uygulama eğlence ve kişisel farkındalık amaçlıdır. Kesinlik iddia etmez; tıbbi, hukuki ya da finansal tavsiye yerine geçmez."
+  ],
+  "f": [
+   "Etkileşimli zodyak çarkı, ev sistemleri ve açı kalıpları",
+   "Antisya ve kontra-antisya noktaları, sabit yıldız paralelleri",
+   "Sabian sembolleri, almuten, drakonik harita ve harmonik haritalar",
+   "Sinastri, kompozit ve Davison haritaları",
+   "Solar, lunar ve Venüs dönüşleri, transitler ve ilerletilmiş harita",
+   "Rektifikasyon (doğum saati bulma), eleksiyon ve saat sorusu",
+   "Çin astrolojisinden BaZi (dört sütun) ve I Ching",
+   "Bugünün transitleri, yeni ay, dolunay ve tutulmalar",
+   "Türkçe ve İngilizce arayüz"
+  ],
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "astrolog",
+  "n": "Esrarlı Akademi: Astroloji",
+  "s": "Astroloji okulu",
+  "c": "Yaşam Tarzı",
+  "g": "astro",
+  "p": "ios",
+  "ic": "wheel",
+  "bg": "linear-gradient(150deg,#0f5c55,#06141f)",
+  "d": "Doğum haritanı çıkarıp sembollerini adım adım okuyabileceğin bir astroloji uygulaması. Günün gökyüzü, sinastri, Sabian sembolleri, dönüş haritaları, BaZi ve I Ching tek uygulamada.",
+  "m": [
+   "Ücretsiz, uygulama içi satın alma",
+   "100 jeton ₺299,99",
+   "Abonelik ve reklam yok"
+  ],
+  "u": "https://apps.apple.com/tr/app/esrarl%C4%B1-akademi-astroloji/id6844914787",
+  "tid": 6844914787,
+  "top": true,
+  "img": "icons/esrarli.webp",
+  "h": [
+   "Doğum tarihini, saatini ve yerini gir; gezegenler, evler ve açılar tek çarkta önüne gelir.",
+   "Bir gezegene dokun, açıları vurgulansın; bir kalıba dokun, ne anlattığını oku.",
+   "Bugün Senin İçin bölümünde günlük transitleri, ay fazını, yeni ay, dolunay ve tutulmaları ücretsiz takip et.",
+   "Daha ayrıntılı analizler jetonla açılır; kaç jeton olduğu açmadan önce yazar."
+  ],
+  "slug": "esrarli-akademi",
+  "title": "Esrarlı Akademi: iPhone için astroloji | Esra Tahtalı",
+  "md": "Esrarlı Akademi, doğum haritanı çıkarıp sembollerini adım adım okuyabileceğin iPhone uygulaması. Sinastri, Sabian sembolleri, dönüş haritaları, BaZi, I Ching.",
+  "b": [
+   "Esrarlı Akademi: Astroloji, Esra Tahtalı'nın iPhone için geliştirdiği astroloji uygulaması. Android telefonlar için olan uygulamasının adı Esrarlı Astroloji.",
+   "Hesap açman gerekmez. Haritan telefonunda hesaplanır, doğum bilgilerin telefonunda kalır; iCloud açıksa açtığın analizlerin yedeği kendi iCloud'unda durur.",
+   "Uygulama eğlence ve eğitim amaçlıdır, kehanet içermez. Tıbbi, hukuki ya da finansal tavsiye yerine geçmez."
+  ],
+  "f": [
+   "Doğum haritası: gezegenler, evler, açılar ve açı kalıpları",
+   "Bugün Senin İçin: günlük transitler ve ay fazı",
+   "Gökyüzü ve Sen: şu anki gökyüzü, sabit yıldızlar ve antisyalar",
+   "Sinastri, ev bindirme, kompozit ve Davison haritaları",
+   "Sabian sembolleri, almuten ve drakonik harita",
+   "Solar, lunar ve Venüs dönüşleri",
+   "BaZi (dört sütun) ve I Ching",
+   "Türkçe ve İngilizce, Face ID ile kilit"
+  ],
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "tatli",
+  "n": "Tatlı Sert",
+  "s": "Seçimli kısa aşk dizileri",
+  "c": "Rol Yapma",
+  "g": "oyun",
+  "p": "ios",
+  "ic": "drama",
+  "bg": "linear-gradient(150deg,#ec407a,#880e4f)",
+  "d": "Yaklaşık üç dakikalık bölümlerden oluşan interaktif aşk dizileri. Seçimlerin hikâyeyi değiştiriyor; sahnelerin çoğu mesajlaşma ve aile grubu sohbetleri üzerinden akıyor.",
+  "m": [
+   "Ücretsiz, dizi paketleri satın alınabilir"
+  ],
+  "u": "https://apps.apple.com/tr/app/tatl%C4%B1-sert/id6845123558",
+  "tid": 6845123558,
+  "img": "icons/tatli.webp",
+  "h": [
+   "Kütüphanedeki 12 diziden birini seç; her dizinin ilk bölümü ücretsiz, üyelik gerekmiyor.",
+   "Telefonun kamerası senin gözün olur; karakterler sana bakıp konuşur, mesajlar ve aile grubu ekranda akar.",
+   "Belli anlarda seçimini yap; hikâye verdiğin karara göre değişir.",
+   "Devamı için tek dizilik bilet, üçlü paket ya da hepsini açan paket al; kaldığın yer iCloud ile eşitlenir."
+  ],
+  "slug": "tatli-sert",
+  "title": "Tatlı Sert: seçimli kısa aşk dizileri | Esra Tahtalı",
+  "md": "Tatlı Sert, yaklaşık üç dakikalık bölümlerden oluşan seçimli aşk dizileri uygulaması. 12 dizi var, her dizinin ilk bölümü ücretsiz. iPhone için.",
+  "b": [
+   "Tatlı Sert, telefon için yazılmış kısa ve seçimli aşk dizilerinden oluşuyor. Kamera senin gözün: karakterler sana bakıyor, sana konuşuyor, aklından geçenler ekranda yazıyor.",
+   "Bütün diziler ve karakterler kurgudur. Uygulamada üyelik, hesap ve reklam yok."
+  ],
+  "f": [
+   "12 dizi, her biri 12 bölüm",
+   "Her bölüm yaklaşık 3 dakika",
+   "Altı dizi kadının, altı dizi erkeğin gözünden",
+   "Mesajlar ve aile grubu sohbetleri üzerinden akan sahneler",
+   "Çizgi roman havasında görseller, seslendirilmiş karakterler",
+   "Kaldığın yer iCloud ile telefonların arasında taşınır"
+  ],
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "kiz",
+  "n": "Kız Muhabbeti",
+  "s": "Kızlarınla kalp widget’ı",
+  "c": "Sosyal Ağ",
+  "g": "sosyal",
+  "p": "ios",
+  "ic": "heart",
+  "bg": "linear-gradient(150deg,#ff80ab,#d81b60)",
+  "d": "Ruh halini arkadaşlarının ana ekranına widget olarak gönderiyorsun; onlar da hızlıca sarılma ya da cevap yolluyor. Buluşma planlama ve isteğe bağlı astroloji yorumları da var.",
+  "m": [
+   "Ücretsiz, Pro aboneliği var"
+  ],
+  "u": "https://apps.apple.com/tr/app/k%C4%B1z-muhabbeti/id6841584557",
+  "tid": 6841584557,
+  "img": "icons/kiz.webp",
+  "h": [
+   "Kalbine bir ruh hali seç; kalp karakterinin yüzü ona göre değişir.",
+   "Arkadaşlarının ruh hali ana ekranındaki widget'ta görünür; widget'a dokunup sarılma, kahve daveti ya da \"buradayım\" gönder.",
+   "Kısır Partisi ile arkadaşlarını davet et, kimlerin geleceğini gör.",
+   "İstersen doğum bilgilerini ekleyip gökyüzü yorumları al. Ücretsiz sürümde 2 arkadaş var, Pro abonelikle sınır kalkar."
+  ],
+  "slug": "kiz-muhabbeti",
+  "title": "Kız Muhabbeti: arkadaşlarla kalp widget'ı | Esra Tahtalı",
+  "md": "Kız Muhabbeti, ruh halini arkadaşlarının ana ekranına widget olarak gönderdiğin iPhone uygulaması. Hazır cevaplar, buluşma daveti ve hatırlatma var.",
+  "b": [
+   "Kız Muhabbeti, kalbinin hâlini yakın arkadaşlarınla paylaştığın bir widget uygulaması. Onlar hâlini ana ekranlarında görür ve tek dokunuşla sarılma, kahve daveti ya da \"buradayım\" gönderir.",
+   "Serbest mesajlaşma yok; yalnızca sarılmalar ve hazır cevaplar var. Onayın olmadan kimse seni ekleyemez, istediğin kişiyi susturabilir ya da engelleyebilirsin."
+  ],
+  "f": [
+   "Ana ekranda arkadaşlarının ruh hali",
+   "Tek dokunuşla sarılma ve hazır cevaplar",
+   "Buluşma daveti; bir gün ve iki saat önce hatırlatma",
+   "İstersen doğum bilgilerinle gökyüzü yorumları; bilgiler telefonunda kalır",
+   "İki görünüm teması",
+   "Hesap açmadan, iCloud ile çalışır"
+  ],
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "tribun",
+  "n": "Tribün Kankam",
+  "s": "Kankanla maç günü widget’ı",
+  "c": "Sosyal Ağ",
+  "g": "sosyal",
+  "p": "ios",
+  "ic": "ball",
+  "bg": "linear-gradient(150deg,#43a047,#1b5e20)",
+  "d": "Taraftarlar maç günü durumunu tek dokunuşla arkadaşlarının ana ekranında paylaşıyor. Takım renginde temalar ve birlikte sürdürülen bir seri sayacı var.",
+  "m": [
+   "Ücretsiz, Tribün Pro aboneliği var"
+  ],
+  "u": "https://apps.apple.com/tr/app/trib%C3%BCn-kankam/id6840928529",
+  "tid": 6840928529,
+  "img": "icons/tribun.webp",
+  "h": [
+   "Dört takım renginden birini seç; uygulama, widget ve simge o renge bürünür.",
+   "Takma adını seç ve sana özel tribün kodunu WhatsApp'tan kankalarına gönder; kayıt gerekmiyor.",
+   "Widget'tan uygulamayı açmadan statta mısın, izliyor musun, gol mü oldu paylaş.",
+   "Golde kankanı dürt. Paylaştığın her durum ortak tribün meşalesini büyütür, 8 gün yakılmazsa söner."
+  ],
+  "slug": "tribun-kankam",
+  "title": "Tribün Kankam: maç günü widget'ı | Esra Tahtalı",
+  "md": "Tribün Kankam, taraftar arkadaşların maç günü durumunu ana ekrandan paylaştığı iPhone widget uygulaması. Dört takım rengi, gol dürtmesi ve ortak meşale.",
+  "b": [
+   "Tribün Kankam, maç günü arkadaşlarının nerede olduğunu ana ekranda gösteren bir widget uygulaması. Maçtayım, izliyorum ya da gol durumunu uygulamayı açmadan paylaşabilirsin.",
+   "Üyelik gerekmiyor: takma ad seçip tribün kodunu arkadaşına gönderiyorsun. Uygulama bağımsızdır; herhangi bir kulüp ya da ligle bağlantısı yoktur."
+  ],
+  "f": [
+   "Sarı-lacivert, sarı-kırmızı, siyah-beyaz ve bordo-mavi temalar",
+   "Widget üzerinden tek dokunuşla durum",
+   "Gol anında arkadaşına dürtme",
+   "Birlikte büyütülen tribün meşalesi",
+   "E-posta, telefon ya da şifre istemez",
+   "Tribün Pro ile 10 kişilik grup ve kilit ekranı widget'ları"
+  ],
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "tespih",
+  "n": "Sesli Tespih",
+  "s": "Söyle, tespih aksın",
+  "c": "Yaşam Tarzı",
+  "g": "manevi",
+  "p": "ios",
+  "ic": "beads",
+  "bg": "linear-gradient(150deg,#8d6e63,#3e2723)",
+  "d": "Sesli zikir ettikçe tane ilerleyip sayı artan dijital tespih. Esmaül Hüsna ve kendi hedeflerin için sayar, ekran kilitliyken de çalışır ve verileri yalnızca telefonda tutar.",
+  "m": [
+   "Ücretsiz",
+   "Pro tek seferlik ₺99,99"
+  ],
+  "u": "https://apps.apple.com/tr/app/sesli-tespih/id6839939655",
+  "tid": 6839939655,
+  "img": "icons/tespih.webp",
+  "h": [
+   "Mikrofona dokun ve zikrini sesli söyle; tanınan her tekrarda bir tane kayar, sayı artar.",
+   "Hazır zikirlerden birini seç ve hedefini belirle: 33, 99, 100, 1000 ya da istediğin sayı.",
+   "İstersen tanelere dokunarak ya da parmağını aşağı kaydırarak say; ekran kilitliyken de sayar.",
+   "Sayacı ve geçmişi Ayarlar'dan sıfırla. Tek seferlik Pro ile yeni tespih taşları ve haftalık grafik açılır."
+  ],
+  "slug": "sesli-tespih",
+  "title": "Sesli Tespih: sesle sayan zikirmatik | Esra Tahtalı",
+  "md": "Sesli Tespih, zikrini söyledikçe taneyi ilerletip sayan dijital tespih uygulaması. Esmaül Hüsna, 33, 99, 100 ve 1000 hedefleri var. iPhone için, reklamsız.",
+  "b": [
+   "Sesli Tespih, sesli zikir ettikçe sayan bir dijital tespih, yani zikirmatik. Mikrofona dokunup zikrini söylersin; tanınan her tekrarda bir tane kayar ve sayı artar.",
+   "Telefonun destekliyorsa ses tanıma cihazda yapılır. Sesin kaydedilmez, zikir geçmişin yalnızca telefonunda durur. Hesap ve reklam yok."
+  ],
+  "f": [
+   "Estağfirullah, Sübhânallah, Elhamdülillah, Allâhu Ekber, Lâ ilâhe illallah ve Salavat",
+   "Esmaül Hüsna: 99 ismin Arapça yazılışı, okunuşu ve kısa anlamı",
+   "33, 99, 100, 1000 ya da kendi hedefin",
+   "Ekran kilitliyken de sayar, tur bitince haber verir",
+   "Dokunarak ya da kaydırarak da sayabilirsin",
+   "Türkçe, İngilizce ve Arapça"
+  ],
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "esma",
+  "n": "Esma Taşı",
+  "s": "99 İsmi anlamıyla ezberle",
+  "c": "Yaşam Tarzı",
+  "g": "manevi",
+  "p": "ios",
+  "ic": "stone",
+  "bg": "linear-gradient(150deg,#26a69a,#004d40)",
+  "d": "Esmaül Hüsna'yı anlamlarıyla ezberleten bir taş oyunu. 5x5 tahtada gösterilen anlama uyan taşı buluyorsun; kaçırdığın isimler tekrar turunda geri geliyor.",
+  "m": [
+   "İlk 22 isim ücretsiz",
+   "Tam sürüm ₺299,99"
+  ],
+  "u": "https://apps.apple.com/tr/app/esma-ta%C5%9F%C4%B1/id6840545124",
+  "tid": 6840545124,
+  "img": "icons/esma.webp",
+  "h": [
+   "Her bölüm 11 ismi anlamlarıyla tanıtarak başlar.",
+   "Ekranın üstünde bir anlam çıkar; 5x5 tahtada ona uyan taşı bul ve parlayan komşu kareye ya da altın hedef kareye taşı.",
+   "Yanlış taşa dokunursan onun anlamını ve ipucu görürsün; taşa basılı tutunca ismin Arapça yazılışı çıkar.",
+   "Kaçırdığın isimler tekrar sorulur. İlk iki bölüm ücretsiz, gerisi tek seferlik Tam Sürüm ile açılır."
+  ],
+  "slug": "esma-tasi",
+  "title": "Esma Taşı: Esmaül Hüsna ezberleme oyunu | Esra Tahtalı",
+  "md": "Esma Taşı, Allah'ın 99 ismini anlamlarıyla ezberlemek için yapılmış bir taş oyunu. 9 bölüm, 5x5 tahta ve tekrar turları var. İlk 22 isim ücretsiz, iPhone için.",
+  "b": [
+   "Esma Taşı, Esmaül Hüsna'yı anlamlarıyla ezberlemen için tasarlanmış bir tahta oyunu. Her bölüm 11 ismi tanıtarak başlar; sonra gösterilen anlama uyan taşı 5x5 tahtada bulursun.",
+   "Kaçırdığın isimler birkaç tur sonra yeniden sorulur ve Hafıza Tekrarı bölümünde toplanır. Reklam ve hesap yok, ilerlemen telefonunda tutulur."
+  ],
+  "f": [
+   "99 isim, 9 bölüm",
+   "Yanlış taşta anlamı ve ipucu görünür",
+   "Zorlandığın isimlerle ayrı tekrar turu",
+   "Taşa basılı tutunca ismin Arapça yazılışı",
+   "Türkçe, İngilizce ve Arapça",
+   "Satın alma dışında internet gerekmez"
+  ],
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "kismet",
+  "n": "Kısmet Fişi",
+  "s": "Ayını kapat, kuponunu al",
+  "c": "Eğlence",
+  "g": "oyun",
+  "p": "ios",
+  "ic": "receipt",
+  "bg": "linear-gradient(150deg,#ffa726,#e65100)",
+  "d": "Yedi kısa soruyu cevaplıyorsun, yılın fiş gibi basılıyor ve yeni yıl için bir kupon çıkıyor. Hedef koyup ulaştığında Instagram hikâyende paylaşabileceğin bir başarı fişi alıyorsun.",
+  "m": [
+   "Tamamen ücretsiz",
+   "Reklam ve hesap yok"
+  ],
+  "u": "https://apps.apple.com/tr/app/k%C4%B1smet-fi%C5%9Fi-hedef-ve-y%C4%B1l-fi%C5%9Fi/id6835936019",
+  "tid": 6835936019,
+  "img": "icons/kismet.webp",
+  "h": [
+   "Yedi kısa soruyu cevapla: en çok nereye para harcadın, kaç kez \"yarın başlarım\" dedin, yılın kelimen ne gibi.",
+   "Makine cevaplarını fiş olarak basar ve yeni dönem için bir kısmet kuponu verir; aylık ya da yıllık fiş alabilirsin.",
+   "Kendi hedefini yaz ya da önerilerden birini seç.",
+   "Hedefine ulaşınca makine başarı fişi basar; onu Instagram hikâyende paylaşabilirsin."
+  ],
+  "slug": "kismet-fisi",
+  "title": "Kısmet Fişi: yılını fiş olarak bas | Esra Tahtalı",
+  "md": "Kısmet Fişi, yedi kısa soruya verdiğin cevapları fiş gibi basan ücretsiz iPhone uygulaması. Aylık ve yıllık fiş, hedef takibi ve başarı fişi var.",
+  "b": [
+   "Kısmet Fişi, ayını ya da yılını bir alışveriş fişi gibi özetleyen küçük bir oyun. Yedi soruyu cevaplarsın, makine cevaplarını basar ve yeni dönem için bir kupon keser.",
+   "Uygulama tamamen ücretsiz. Hesap, reklam ve uygulama içi satın alma yok; internet olmadan da çalışır."
+  ],
+  "f": [
+   "Aylık ya da yıllık fiş",
+   "Hazır hedefler ya da kendi hedefin",
+   "Hedefine ulaşınca başarı fişi",
+   "Fişi Instagram hikâyende paylaşma",
+   "Ay sonunda hatırlatma",
+   "Türkçe ve İngilizce"
+  ],
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "nrm",
+  "n": "NRM – No Regret Machine",
+  "s": "Pişmansızlık Makinesi",
+  "c": "Eğlence",
+  "g": "oyun",
+  "p": "ios",
+  "ic": "machine",
+  "bg": "linear-gradient(150deg,#7e57c2,#311b92)",
+  "d": "Bir kararını beş soruyla makineden geçiriyorsun, cevapların pişmanlık riskiyle birlikte fiş olarak çıkıyor. Haftalar sonra nasıl hissettiğini soruyor ve zamanla örüntülerini gösteriyor.",
+  "m": [
+   "Tek seferlik ₺99,99",
+   "Çevrimdışı, abonelik yok"
+  ],
+  "u": "https://apps.apple.com/tr/app/nrm-no-regret-machine/id6835764949",
+  "tid": 6835764949,
+  "img": "icons/nrm.webp",
+  "h": [
+   "Kolu çek ve kararınla ilgili beş kısa soruyu cevapla.",
+   "Makine cevaplarını, pişmanlık riski değerlendirmesiyle birlikte fiş olarak basar.",
+   "Yapmak, beklemek ya da vazgeçmek arasında kararı sen verirsin; makine senin yerine seçmez.",
+   "Haftalar sonra nasıl hissettiğini sorar; beş dönüşten sonra kendi örüntülerini görürsün."
+  ],
+  "slug": "nrm-no-regret-machine",
+  "title": "NRM – No Regret Machine: karar oyunu | Esra Tahtalı",
+  "md": "NRM – No Regret Machine, bir kararını beş kısa soruyla gözden geçirip cevaplarını fiş olarak basan iPhone uygulaması. Haftalar sonra nasıl hissettiğini sorar.",
+  "b": [
+   "NRM, yani Pişmansızlık Makinesi, bir karar vermeden önce durup düşünmek için yapılmış bir oyun. Kolu çeker, beş kısa soruyu yanıtlar ve cevaplarını fiş olarak alırsın.",
+   "Kararı her zaman sen verirsin. Uygulama bir oyundur; psikolojik, tıbbi, finansal ya da hukuki tavsiye yerine geçmez."
+  ],
+  "f": [
+   "Ruh haline ve kararın geri alınabilirliğine bakan sorular",
+   "Yap, beklet ya da vazgeç seçenekleri",
+   "Haftalar ya da aylar sonra yeniden sorar",
+   "Beş dönüşten sonra kendi örüntülerin",
+   "İnternet olmadan çalışır",
+   "Verilerin yalnızca telefonunda kalır"
+  ],
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "isine",
+  "n": "İşine Bak: Sınır & Odak",
+  "s": "Sınırlar ve odak, çevrimdışı",
+  "c": "Yaşam Tarzı",
+  "g": "yasam",
+  "p": "ios",
+  "ic": "shield",
+  "bg": "linear-gradient(150deg,#78909c,#263238)",
+  "d": "Evlilik, para, kilo gibi özel sorulara hazır ve esprili cevaplar veriyor. Seçtiğin uygulamaları engelleyen bir odak sayacı, sınır koyma dersleri ve haftalık rapor da içinde.",
+  "m": [
+   "Ücretsiz",
+   "Pro tek seferlik ₺99,99"
+  ],
+  "u": "https://apps.apple.com/tr/app/i-%C5%9Fine-bak-s%C4%B1n%C4%B1r-odak/id6837917414",
+  "tid": 6837917414,
+  "img": "icons/isine.webp",
+  "h": [
+   "Evlilik, çocuk, para, iş ya da kilo gibi bir konu seç; o konudaki sorulara hazır cevaplar gelsin.",
+   "Ya da kendi sorunu yaz, kimin sorduğunu seç ve duruma uygun cevap önerileri al.",
+   "Beğendiğin cevabı kopyala ya da kart olarak paylaş.",
+   "Odak bölümünde güne en fazla üç küçük hedef koy ve odak sayacını kullan."
+  ],
+  "slug": "isine-bak",
+  "title": "İşine Bak: özel sorulara hazır cevaplar | Esra Tahtalı",
+  "md": "İşine Bak, evlilik, çocuk, para gibi özel sorulara hazır cevaplar veren iPhone uygulaması. Odak sayacı, küçük günlük hedefler ve haftalık rapor da içinde.",
+  "b": [
+   "İşine Bak: Sınır & Odak, \"Ne zaman evleniyorsun?\" gibi sorulara hazır ve esprili cevaplar veren bir uygulama. Kendi sorunu yazıp soranın kim olduğunu seçerek de cevap önerisi alabilirsin.",
+   "Odak bölümünde günlük küçük hedefler, odak sayacı ve seçtiğin uygulamaları engelleyen Kalkan var. Hesap ve reklam yok; yazdıkların telefonunda kalır."
+  ],
+  "f": [
+   "Evlilik, çocuk, para, iş ve kilo gibi konularda hazır cevaplar",
+   "Bayram ve düğün gibi günler için ayrı mod",
+   "Cevabı kopyalama ya da kart olarak paylaşma",
+   "Güne en fazla üç küçük hedef",
+   "Sınır koymayı anlatan kısa dersler",
+   "Haftalık rapor",
+   "Türkçe ve İngilizce"
+  ],
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "developer-ol",
+  "n": "Developer Ol",
+  "s": "Bağımsız geliştirici olma oyunu",
+  "c": "Simülasyon ve strateji",
+  "g": "oyun",
+  "p": "ios",
+  "ic": "wheel",
+  "bg": "linear-gradient(150deg,#29b6f6,#01579b)",
+  "d": "Gecekonduda eski bir telefon ve ikinci el bir bilgisayarla başlıyorsun. Uygulamanı yapıp yayınlıyor, reklamla büyütüyor; gecekondudan akıllı eve, oradan yurt dışına uzanıyorsun.",
+  "m": [
+   "Ücretsiz başlangıç",
+   "Tam sürüm tek seferlik",
+   "Reklam ve abonelik yok"
+  ],
+  "u": "https://apps.apple.com/tr/app/developer-ol/id6843974360",
+  "tid": 6843974360,
+  "top": false,
+  "img": "icons/developer-ol.png",
+  "h": [
+   "Kütüphaneleri gez, kaynak topla, fikrini olgunlaştır.",
+   "Bilgisayarın başına otur, kodla, tasarla, incelemeye gönder.",
+   "Doğru başlık, alt başlık ve anahtar kelimelerle sıralamada yüksel.",
+   "Gecekondu bölümü ücretsiz; akıllı ev, arabalar ve yurt dışı bölümleri tek seferlik Tam Sürüm ile açılır."
+  ],
+  "title": "Developer Ol: uygulama geliştirici oyunu | Esra Tahtalı",
+  "md": "Developer Ol, gecekonduda eski bir bilgisayarla başlayıp uygulamalarını yayınladığın simülasyon oyunu. Kodla, tasarla, mağazada yüksel. iPhone için.",
+  "b": [
+   "Developer Ol, bağımsız bir uygulama geliştiricisinin hayatını anlatan bir simülasyon ve strateji oyunu. Fikir bulur, kodlar, tasarlar, incelemeye gönderir ve mağazada yükselmeye çalışırsın.",
+   "Uygulaman tutmazsa oyun bitmez: yön değiştirebilir, bekleyebilir ya da yeni bir fikre geçebilirsin. Oyundaki uygulama ve kullanıcılar kurgudur."
+  ],
+  "f": [
+   "Gecekondudan akıllı eve, oradan yurt dışına uzanan yol",
+   "İçinde gezilebilen 3D ev",
+   "Reklam bütçesi ve büyüme kararları",
+   "Ana ekran ve kilit ekranı widget'ları",
+   "Game Center sıralaması",
+   "Türkçe ve İngilizce"
+  ],
+  "slug": "developer-ol",
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "muneccim-ol",
+  "n": "Müneccim Ol",
+  "s": "Osmanlı sarayında müneccimbaşı oyunu",
+  "c": "Strateji ve simülasyon",
+  "g": "astro",
+  "p": "ios",
+  "ic": "wheel",
+  "bg": "linear-gradient(150deg,#8e24aa,#1a0b3d)",
+  "d": "1577 İstanbul'unda yeni kurulan rasathanenin müneccimisin. Padişaha sefer günü, şehzadenin doğum vakti gibi konularda dönemin gerçek gökyüzüne bakarak tavsiye veriyorsun.",
+  "m": [
+   "İlk 3 gün ücretsiz",
+   "Tam oyun tek seferlik",
+   "Reklam ve abonelik yok"
+  ],
+  "u": "https://apps.apple.com/tr/app/m%C3%BCneccim-ol/id6843703087",
+  "tid": 6843703087,
+  "top": true,
+  "img": "icons/muneccim-ol.png",
+  "h": [
+   "Huzura çık: padişahın, sadrazamın, kaptan-ı deryanın sorularını dinle.",
+   "Zayiçe kur: önümüzdeki on dört günün eşref saatine bak, en parlak günü seç.",
+   "Sefer: iki ordunun haritada karşılaşmasını izle. Kaybedilen seferin bedelini müneccimbaşı öder; yerine yeni bir karakter gelir.",
+   "Doğum: şehzadenin doğum vaktini padişahın yıldızına göre seç. Yıllar sonra tahta çıkan o olabilir."
+  ],
+  "title": "Müneccim Ol: Osmanlı sarayında strateji oyunu | Esra Tahtalı",
+  "md": "Müneccim Ol, 1577 İstanbul'unda saray müneccimi olduğun strateji oyunu. Kararlarını dönemin gerçek gökyüzüne bakarak verirsin. İlk 3 oyun günü ücretsiz.",
+  "b": [
+   "Müneccim Ol, 1577'de Osmanlı sarayında geçen bir strateji ve simülasyon oyunu. Yeni kurulan rasathanenin müneccimisin; padişahın sefer, barış ve donanma sorularına gökyüzüne bakarak cevap verirsin.",
+   "Gökyüzü hesapları gerçek, padişah ve saraydaki kişiler kurgudur. Oyun, oynayan kişi hakkında fal ya da kişisel yorum yapmaz."
+  ],
+  "f": [
+   "Kırk saat sorusu ve on iki mertebe",
+   "Rasathanede gözlem aletleri ve tahmin defteri",
+   "Usturlapla yıldız hizalama",
+   "Safevi, Venedik, Habsburg ve Lehistan ile ilişkiler",
+   "Arz Odası'ndan Harem'e gezilebilen saray",
+   "Türkçe ve İngilizce"
+  ],
+  "slug": "muneccim-ol",
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "siper-hatti",
+  "n": "Siper Hattı",
+  "s": "Tek dokunuşla siper savunma oyunu",
+  "c": "Strateji ve aksiyon",
+  "g": "oyun",
+  "p": "ios",
+  "ic": "wheel",
+  "bg": "linear-gradient(150deg,#689f38,#1b3a0f)",
+  "d": "Tek dokunuşla oynanan, kısa ve tekrar tekrar oynanabilen bir savunma oyunu. Dört farklı cephede dalga dalga gelen düşmana karşı siperini tutuyorsun.",
+  "m": [
+   "Tek seferlik ₺149,99"
+  ],
+  "u": "https://apps.apple.com/tr/app/siper-hatt%C4%B1/id6846736374",
+  "tid": 6846736374,
+  "top": false,
+  "img": "icons/siper-hatti.png",
+  "h": [
+   "Bir alana dokun, askerlerin ateş etsin; sipere dokun, askerin siper alsın.",
+   "Kırmızı uyarı şeridi ve düdük topçu atışının geldiğini gösterir; zamanında siper alırsan askerin kurtulur.",
+   "Ormanlık Sırt, Çamurlu Vadi, Karlı Geçit ve fişeklerle aydınlanan gece baskınında ağaç ve kaya arkasındaki düşmanlara, keskin nişancılara dikkat et.",
+   "Her dalgadan sonra 3 destek kartından birini seç, kartları birleştirerek kendi taktiğini kur."
+  ],
+  "title": "Siper Hattı: tek dokunuşla savunma oyunu | Esra Tahtalı",
+  "md": "Siper Hattı, tek dokunuşla oynanan kısa bir siper savunma oyunu. Dört cephe, dalga dalga gelen düşman ve destek kartları. Reklamsız, internet gerekmez.",
+  "b": [
+   "Siper Hattı, kısa ve tekrar tekrar oynanabilen bir savunma oyunu. Alana dokununca askerin ateş eder, sipere dokununca siper alır; topçu atışını zamanında fark etmen gerekir.",
+   "Oyun bir kez satın alınır. Reklam ve uygulama içi satın alma yok, internet gerekmez."
+  ],
+  "f": [
+   "Ormanlık Sırt, Çamurlu Vadi, Karlı Geçit ve Gece Baskını",
+   "Her cephenin kendi kuralı",
+   "Her dalgadan sonra üç destek kartından biri",
+   "Delici mermi, mayın tarlası, dikenli tel ve dost topçu",
+   "Game Center sıralaması"
+  ],
+  "slug": "siper-hatti",
+  "mod": "2026-12-30"
+ },
+ {
+  "id": "uzay-macerasi",
+  "n": "Uzay Macerası",
+  "s": "Ay'dan Satürn'e uzay kayağı",
+  "c": "Aksiyon",
+  "g": "oyun",
+  "p": "ios",
+  "ic": "wheel",
+  "bg": "linear-gradient(150deg,#3949ab,#0b0b2e)",
+  "d": "Sevimli bir astronotla oynanan 3D uzay snowboard oyunu. Ay'ın zirvesinden kayıp Mars'ta göktaşlarını atlıyor, Europa'da buz raylarında kayıyor, Satürn'ün altındaki Atlantis köyüne iniyorsun.",
+  "m": [
+   "Ay dünyası ücretsiz",
+   "Tam sürüm tek seferlik",
+   "Reklam ve abonelik yok"
+  ],
+  "u": "https://apps.apple.com/tr/app/uzay-maceras%C4%B1/id6848103999",
+  "tid": 6848103999,
+  "top": false,
+  "img": "icons/uzay-macerasi.png",
+  "h": [
+   "İlk açılışta astronotun için pembe ya da mavi kostüm seç.",
+   "Ekranın sol ya da sağ yarısına dokunarak yerde yön ver, havada 360 derece dön; ZIPLA ile rampalardan havalan.",
+   "Spin, uzun uçuş, kusursuz iniş ve ray kaymasını art arda yaparak x5 çarpana ulaş.",
+   "Macera, Zamana Karşı ya da Zen modunu seç. Ay ücretsiz; Mars, Jüpiter ve Satürn tek seferlik Tam Sürüm ile açılır."
+  ],
+  "title": "Uzay Macerası: 3D uzay snowboard oyunu | Esra Tahtalı",
+  "md": "Uzay Macerası, sevimli bir astronotla Ay'dan Satürn'e kaydığın 3D snowboard oyunu. Üç mod, dört dünya var. Ay dünyası ücretsiz, reklam yok. iPhone için.",
+  "b": [
+   "Uzay Macerası, bir astronotla oynanan 3D uzay snowboard oyunu. Ay'ın düşük yerçekiminde başlar, Mars'ın kanyonlarından ve Europa'nın buzundan geçip Satürn'deki Atlantis köyüne inersin.",
+   "Gökyüzündeki gezegenler NASA görüntülerinden hazırlandı; NASA oyunu desteklemez ya da onaylamaz. Hesap yok, internet olmadan oynanır."
+  ],
+  "f": [
+   "Ay, Mars, Jüpiter ve Satürn dünyaları",
+   "Macera, 90 saniyelik Zamana Karşı ve Zen modları",
+   "Spin, uzun uçuş ve kusursuz inişle x5 çarpan",
+   "Pembe ya da mavi astronot kostümü",
+   "Türkçe ve İngilizce"
+  ],
+  "slug": "uzay-macerasi",
+  "mod": "2026-12-30"
+ }
+]

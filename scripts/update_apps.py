@@ -2,15 +2,18 @@
 
 Apple'ın herkese açık iTunes Lookup listesini okur. Sayfada olmayan bir iOS
 uygulaması bulursa adını, kısa açıklamasını, kategorisini, fiyatını ve simgesini
-index.html içindeki listeye ekler. Var olan kayıtlara (Google Play uygulaması
-dahil) dokunmaz. Astroloji uygulamaları sayfada hep en üstte gösterilir.
+apps.json listesine ekler, sonra siteyi yeniden üretir (build_pages.py). Var olan
+kayıtlara (Google Play uygulaması dahil) dokunmaz. Astroloji uygulamaları sayfada
+hep en üstte gösterilir.
 """
-import json, os, re, sys, urllib.request
+import datetime, json, os, re, sys, urllib.request
+
+import build_pages
 
 ARTIST_ID = "6829429715"  # App Store geliştirici sayfası: esra tahtali
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGE = os.path.join(ROOT, "index.html")
-START, END = "/*APPS_START*/", "/*APPS_END*/"
+DATA = os.path.join(ROOT, "apps.json")
+RESERVED = {"icons", "og", "scripts"}  # klasör adları, sayfa adresi olamaz
 
 GENRES = {6014: ("Oyun", "oyun"), 6016: ("Eğlence", "oyun"), 6005: ("Sosyal Ağ", "sosyal"),
           6012: ("Yaşam Tarzı", "yasam"), 6013: ("Sağlık ve Fitness", "yasam"),
@@ -74,11 +77,10 @@ def steps(desc):
 
 
 def main():
-    html = open(PAGE, encoding="utf-8").read()
-    a, b = html.index(START) + len(START), html.index(END)
-    apps = json.loads(html[a:b])
+    with open(DATA, encoding="utf-8") as f:
+        apps = json.load(f)
     known = {x.get("tid") for x in apps if x.get("tid")}
-    taken = {x["id"] for x in apps}
+    taken = RESERVED | {x["id"] for x in apps} | {x["slug"] for x in apps if x.get("slug")}
 
     found = {}
     for country in ("tr", "us"):
@@ -119,26 +121,23 @@ def main():
             f.write(data)
         price = x.get("formattedPrice") or ("Ücretsiz" if not x.get("price") else "")
         apps.append({
-            "id": app_id, "n": name, "s": clip(first.split("\n")[0], 70),
+            "id": app_id, "slug": app_id, "n": name, "s": clip(first.split("\n")[0], 70),
             "c": label, "g": "astro" if top else group, "p": "ios", "ic": "wheel",
             "bg": BGS[len(apps) % len(BGS)], "d": clip(first, 220),
             "m": [price] if price else [],
             "u": x.get("trackViewUrl", "").split("?")[0], "tid": tid,
             "top": top, "img": img, "h": steps(desc),
+            "mod": datetime.date.today().isoformat(),
         })
         added.append(name)
 
-    if not added:
+    if added:
+        with open(DATA, "w", encoding="utf-8") as f:
+            json.dump(apps, f, ensure_ascii=False, indent=1)
+        print("Eklendi: " + ", ".join(added))
+    else:
         print("Yeni uygulama yok.")
-        return
-    body = "[\n" + ",\n".join(json.dumps(x, ensure_ascii=False) for x in apps) + "\n]"
-    html = html[:a] + body + html[b:]
-    counts = {"all": len(apps), "ios": sum(x["p"] == "ios" for x in apps),
-              "and": sum(x["p"] == "android" for x in apps)}
-    for k, v in counts.items():  # JS çalışmadan görünen sayılar
-        html = re.sub(r'(id="n-%s">)\d+(<)' % k, r"\g<1>%d\g<2>" % v, html)
-    open(PAGE, "w", encoding="utf-8").write(html)
-    print("Eklendi: " + ", ".join(added))
+    build_pages.build()
 
 
 if __name__ == "__main__":
